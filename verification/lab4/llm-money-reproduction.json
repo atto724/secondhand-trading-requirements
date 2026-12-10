@@ -1,0 +1,53 @@
+{
+  "decimal_precision": 28,
+  "database_access": false,
+  "cases": [
+    {
+      "input": "19.90",
+      "expected_accept": true,
+      "actual": {
+        "accepted": true,
+        "cents": 1990
+      },
+      "matches_expectation": true
+    },
+    {
+      "input": "1.234",
+      "expected_accept": false,
+      "actual": {
+        "accepted": false,
+        "exception": "ValueError",
+        "message": "价格最多精确到分。"
+      },
+      "matches_expectation": true
+    },
+    {
+      "input": "1.00000000000000000000000000000",
+      "expected_accept": true,
+      "actual": {
+        "accepted": true,
+        "cents": 100
+      },
+      "matches_expectation": true
+    },
+    {
+      "input": "1.00000000000000000000000000001",
+      "expected_accept": false,
+      "actual": {
+        "accepted": true,
+        "cents": 100
+      },
+      "matches_expectation": false
+    },
+    {
+      "input": "19.90000000000000000000000000001",
+      "expected_accept": false,
+      "actual": {
+        "accepted": true,
+        "cents": 1990
+      },
+      "matches_expectation": false
+    }
+  ],
+  "mismatches": 2
+}

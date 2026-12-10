@@ -1,0 +1,25 @@
+{
+  "record_type": "initial_model_candidate_before_reproduction",
+  "findings": [
+    {
+      "id": "LLM-001",
+      "File": "code/core.py",
+      "function": "money",
+      "status": "pending_reproduction",
+      "name": "长小数在换算为分时可能被Decimal上下文舍入并错误接受",
+      "hypothesis": "Decimal构造保留长小数，但amount * 100按默认28位有效数字运算；舍入后的cents可能等于其整数值，绕过分精度校验。",
+      "reachable_from": "code/editor_ui.py:validate_field与ProductEditor.save均调用money转换价格输入",
+      "expected": "数值不能精确换算成整数分时抛出ValueError，不保存近似金额。",
+      "proposed_check": "将1.234与超过28位有效数字的1.000...001等输入作对照，用Fraction提供不舍入的独立精度判断。",
+      "scope": "输入校验/金额精度；尚未宣称数据库损坏或权限绕过。"
+    }
+  ],
+  "other_checks": [
+    "本人预约：reserve明确检查seller_id == actor。",
+    "确认一人后其余等待失效：confirm_reservation同事务更新，schema部分唯一索引提供额外约束。",
+    "取消申请自己同意：respond_cancel明确拒绝actor == cancel_by。",
+    "7天未确认：run_timeouts只提醒，无自动成交更新。",
+    "管理员与归属操作：所读入口使用active、require_role、admin及owner/参与者校验，未发现已证实的权限绕过。",
+    "以上是核查结果而非模型错误报告，不将其伪造为false_positive。"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "command": ".\\code\\.venv\\Scripts\\python.exe -X utf8 verification/lab4/reproduce_llm_money.py",
+  "exit_code": 1,
+  "stderr": "",
+  "previous_attempt": {
+    "exit_code": 1,
+    "error": "ModuleNotFoundError: No module named 'core'",
+    "cause": "辅助复现脚本最初把项目根目录parents[2]误写为parents[3]，修正后重跑；不是被测程序缺陷。"
+  },
+  "scope": "五个最小输入对照；不是完整单元测试或全量回归。"
+}

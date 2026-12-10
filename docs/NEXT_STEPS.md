@@ -2,6 +2,10 @@
 
 ## 实验四（2026-12-09开始）
 
+- 用户已亲自执行LLM-001最小复现并提供截图：5组输入、2个偏差，与助手首次结果一致，仍计1个缺陷。原截图与观察记录已保存在verification/lab4/llm-money-user-reproduction.png及llm-user-reproduction.json；不据截图冒称用户已完成代码审查。下一小步保存本轮大模型分析Git证据，再核对第三路工具的适用性，生产源码仍未修复。
+
+- 第一轮大模型分析已在79ef81f源码上开展，提示词规范、阅读范围/哈希、初始候选及最小复现保存在verification/lab4/llm-*和reproduce_llm_money.py。发现LLM-001：core.money乘100按Decimal默认28位精度舍入后再检查整数性，长小数可错误接受。5个对照输入中2个出现偏差，为同一缺陷；助手已复现，用户独立判断待完成。结果在verification/lab4/analyze/ChatGPT/{true_positive,false_positive}.json，分别1条和空对象，未编造误报。源码未修复，未植入缺陷，未访问数据库或执行全量回归；辅助脚本首次路径错误及修正记录另存。当前未达到3项修复要求。下一步带用户检查复现结果、留存分析证据，再讨论第三路工具及后续测试，不为凑数改动代码。
+
 - 2026-12-10：用户已提交基线96fb631，并在code目录用Pylint4.1.3扫描顶层27个Python文件；已核对日志，10.00/10、零诊断。原始输出、版本、配置快照、截图与说明保存在verification/lab4/pylint-*。沿用既有禁用规则及阈值，不等于默认配置或业务无缺陷；零报告时误报率不适用。本轮未运行测试。下一小步保存此次Git证据，再进行保留prompt与结果的大模型分析；第三路工具选择仍待可行性核对。
 
 - 已收到并完整阅读实验四5页要求及实验三正式提交报告26页；正式ZIP存archive/lab3，84个code/UML文件核对支持以197c461为基线。证据见verification/lab4/baseline.json和lab3-submission-review.json。

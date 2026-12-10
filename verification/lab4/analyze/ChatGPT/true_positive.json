@@ -1,0 +1,29 @@
+{
+  "LLM-001": {
+    "name": "Decimal运算舍入导致长小数价格绕过分精度校验",
+    "File": "code/core.py",
+    "Line": 177,
+    "At": "cents = amount * 100",
+    "related_line": 178,
+    "function": "money",
+    "origin": "原始提交代码中发现，非主动植入",
+    "classification": "true_positive",
+    "validation": "助手已最小复现，用户独立审查待完成",
+    "trigger": "1.00000000000000000000000000001",
+    "expected": "ValueError：不能精确换算为整数分。",
+    "actual": "返回100分，输入被错误接受。",
+    "root_cause": "Decimal构造保留长小数，但乘法受默认28位有效数字上下文限制；低位非零数被舍入后，整数性检查已看不到原始精度。",
+    "impact": "商品表单价格校验可接受含不足一分钱尾数的输入并静默保存近似分值；未证明数据损坏、损失或权限绕过。",
+    "reachability": [
+      "code/editor_ui.py:175",
+      "code/editor_ui.py:274"
+    ],
+    "evidence": [
+      "verification/lab4/reproduce_llm_money.py",
+      "verification/lab4/llm-money-reproduction.json",
+      "verification/lab4/llm-reproduction-run.json"
+    ],
+    "finding_count": 1,
+    "note": "两个异常输入是同一根因。尚未修复；不冒充用户已审查。"
+  }
+}

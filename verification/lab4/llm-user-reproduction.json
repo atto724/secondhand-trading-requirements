@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-12-10T09:26:21+08:00",
+  "finding": "LLM-001",
+  "source": "用户执行最小复现脚本后提供的终端截图",
+  "screenshot": "verification/lab4/llm-money-user-reproduction.png",
+  "screenshot_sha256": "2fc69a4b00886bc72c8e6a81130f3f27c7aa8b576ac62910b533d2c0469381cc",
+  "observed": {
+    "decimal_precision": 28,
+    "database_access": false,
+    "case_count": 5,
+    "mismatches": 2,
+    "unexpectedly_accepted_inputs": [
+      "1.00000000000000000000000000001",
+      "19.90000000000000000000000000001"
+    ],
+    "returned_cents": [
+      100,
+      1990
+    ]
+  },
+  "comparison": "截图显示的5组结果与llm-money-reproduction.json一致。",
+  "finding_count": 1,
+  "exit_code": "截图未展示，不补造用户本次执行退出码。",
+  "user_review_note": "已收到用户实际运行截图；不据此声称用户已完成代码审阅、独立判断或实验报告书写。",
+  "repair_status": "未修改生产源码，保留修复前证据。"
+}

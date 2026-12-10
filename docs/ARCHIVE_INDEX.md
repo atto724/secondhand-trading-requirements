@@ -23,6 +23,9 @@
 | 实验一原始提交内容 | archive/lab1/submitted/ | report.pdf、requirements.md、chat.txt |
 | 实验二原始提交ZIP | archive/lab2/实验2_241220141_冯爱丽.zip | 与用户提供文件字节一致，不覆盖 |
 | 实验二原始提交内容 | archive/lab2/submitted/ | 实验报告.pdf、UML、UI界面；忽略包内.git链接文件 |
+| 实验三原始提交ZIP（2026-12-09补充） | archive/lab3/实验3_241220141_冯爱丽.zip | 从用户桌面原样复制；含code、UML、报告及包内演示数据，不覆盖 |
+| 实验三报告只读副本 | archive/lab3/submitted/实验报告.pdf | 从ZIP原样提取，共26页；其他提交文件保留在原始ZIP内 |
+| 实验三提交包与实验四基线核对 | verification/lab4/lab3-submission-review.json | 84个受跟踪code/UML文件与工作区字节一致，与197c461忽略CRLF后一致；本轮未重跑测试 |
 | 原件校验 | archive/MANIFEST.json | SHA-256校验值 |
 | 四张界面可编辑参考底稿 | archive/lab2/editable_reference/ | 设计过程SVG参考，不冒充正式提交图 |
 

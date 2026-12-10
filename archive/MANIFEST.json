@@ -10,5 +10,11 @@
     "archive": "archive/lab2/实验2_241220141_冯爱丽.zip",
     "sha256": "ba35934f14f9c8cc61afd6ec50c5045e647dc3cb72bb486529294237724c3740",
     "source": "用户在实验三聊天提供的原始提交压缩包"
+  },
+  {
+    "stage": "lab3",
+    "archive": "archive/lab3/实验3_241220141_冯爱丽.zip",
+    "sha256": "75226615bf1a972c7ecaf5ba4c0298586c62df5120e254bfce7a0bb7a5828a71",
+    "source": "用户于2026-12-09提供的桌面实验三正式提交ZIP；原样复制，未移动原件"
   }
 ]

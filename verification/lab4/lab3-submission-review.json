@@ -1,0 +1,534 @@
+{
+  "source_zip": "C:\\Users\\12822\\Desktop\\实验3_241220141_冯爱丽.zip",
+  "archive_zip": "archive/lab3/实验3_241220141_冯爱丽.zip",
+  "zip_sha256": "75226615bf1a972c7ecaf5ba4c0298586c62df5120e254bfce7a0bb7a5828a71",
+  "zip_crc_check": "passed",
+  "zip_file_count": 140,
+  "git_commit": "197c461e49aa30f04d353999adbd91b94e07890a",
+  "comparison": [
+    {
+      "path": "UML/UML卖家确认预约序列图.png",
+      "sha256": "2e25a2044bc659326e456dfc6b71404b0b7b1bd31f2c548fac671e5eeac41c44",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "UML/UML卖家确认预约序列图.puml",
+      "sha256": "b462e242e5232870d17b94b4711e8c8b79fead96034512adebebd7dc2f87183b",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "UML/UML商品状态图.png",
+      "sha256": "91778211a6aabf4e83b8733c08090e67030f805874d223625cf95937779dbb40",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "UML/UML商品状态图.puml",
+      "sha256": "f36b41a76f78a0206ef4972d52d25a45d5d0ffd9e863c92da1252b85bc80db80",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "UML/UML类图.png",
+      "sha256": "7741850a2215ce22abd20e0189a1893b13ea3cdfa7113bdd7f3d3d58e40b0f41",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "UML/UML类图.puml",
+      "sha256": "fb35e3414a94ee3e1e9dccbe59c0a9f0f4092e5a17471d16c6bd2783f1a22e63",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "UML/UML组件图.png",
+      "sha256": "d32342b2941599e62b532eca76053f73262877e5103bf9842e4ce08b3e4036a8",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "UML/UML组件图.puml",
+      "sha256": "a013bc04da83c86a00bb7da4373d9df59385f91b97f1ecd886c9d012894749f6",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/README.md",
+      "sha256": "145ef197dba85f2b52e44aac43432f6926ff8be118bf833ed067ba227ee174db",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/accounts.py",
+      "sha256": "0c106646cbe4551254674b2fd5dbb59a3eeb2f34bf36294251aea171326dc154",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/admin_ui.py",
+      "sha256": "a71ec7da37854eb8baeb15ff31c67082e951c1793c65af30e50fe0e9ca56fd07",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/benchmark.py",
+      "sha256": "22366b7b3db5fe5548f0d2e4ed3af1c3b765c3a0de7cc7a1b1137c994ded3169",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/catalog.py",
+      "sha256": "1c1b2782174f6e6a1ff58cdfc7881d46f4ac1d9600a81a76db1ca76dbb663158",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/community.py",
+      "sha256": "3c100e32fea1e64d0fa36af35fbf9aa96bc3768deae10034a3b35f71d76bee0c",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/core.py",
+      "sha256": "30250c83fd616bfa4d341f776e1c7b1eff62df2601dd633aa02358078b894a76",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/database.py",
+      "sha256": "2cc00206843e67b47b84ec680137c8a97c8bdfb0b224c5330381e31c7f43a7f1",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo.py",
+      "sha256": "c9a9edbe16af2410450c5d70645ad26ae59ff06f9566f4cf6edf7c9c6a976743",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/README.md",
+      "sha256": "8ef46ba9c50d29e30766d9e12eef1fddf1b92e4b8700eaca6516c9f8eaa7537b",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/__init__.py",
+      "sha256": "23b29e0aeaaa26f1470e7d3f6b7e0b73bc8a94bf4267d73e60f717eae9210747",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/avatar_1.jpg",
+      "sha256": "8e2fe755b06666cb46483a8a44d0a129bc05d011843ef2ffe7adbe4fc88eb08a",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/avatar_2.jpg",
+      "sha256": "c26e989e8666fdef87a801a5316ea60ad1599e0c32fd4be2b0edd2e494b5797d",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/avatar_3.jpg",
+      "sha256": "ed6ae6d841afa2c6d46eb0d674bb50fcdb985b14679622b087c761ce383d154f",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/avatar_4.jpg",
+      "sha256": "29cb9ff932b6703a7bd38a1c08e8c72a941716e9739abfb7a197c8e63e8a5201",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/backpack.jpg",
+      "sha256": "81df4fd22074af9238cc2bf511de21db3b363c52eb65f5d18e5df38ae76e0619",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/backpack_detail_1.jpg",
+      "sha256": "d19ea074335ed8fa24d30f08d9841bb776fd28246cbe12f810b6ef42e5664119",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/badminton.jpg",
+      "sha256": "f2edc70a9dccb9361cfd5e86b86a3de546786d67e0cfecba0045c9b5af10f327",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/bear_light.jpg",
+      "sha256": "dfdf25521daa0b0fef44942c196880e2b49b3f157b44c79a805a93794091b3ca",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/bear_light_detail_1.jpg",
+      "sha256": "84091b66cc9f3857e34f837a44e057535fb1b42b725ae9bd1a60f5d2165b4bc8",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/bear_light_detail_2.jpg",
+      "sha256": "9d5e774b71260f9a4b1619512d82cfd8d1955e2d324e9e2104838635293acb82",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/board_game.jpg",
+      "sha256": "4bb370921146e0dbb7bef29e2674009c1d8961cfb57a0fd619021c69c6b3c403",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/board_game_detail_1.jpg",
+      "sha256": "ae5e757bdde8e23bed355460c395bea92a7fa906aa9b53d19ceee2e8e6e6f220",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/chair.jpg",
+      "sha256": "3bcce9b780ebad4cb1b5fa15eabf80d654cb02ae08ad48afddb0cca2b7756f5d",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/desk_lamp.jpg",
+      "sha256": "2c88bcff6b7601df4ff8cbfe2e8b531bbdcbb8ff84c22686a6f7ed48779c0f8e",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/foundation.jpg",
+      "sha256": "2b1d76abda62f94eead63794f42578bedc8ad352841d4194ca57d39e91851b5d",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/foundation_detail_1.jpg",
+      "sha256": "3dda981d00fe1ba440542c21f627939d4087cab48e97e9bf716a868c8ee846c9",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/foundation_detail_2.jpg",
+      "sha256": "ebf58292e5b5408cd8902b48d8d2d0a330dae9bbb1d5c6586aa45fa2aa13531e",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/handbag.jpg",
+      "sha256": "25b36c91264ffcc79a2ef5a37d7a425b43d2a8a2616da42098d2caaaf1588a67",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/handbag_detail_1.jpg",
+      "sha256": "26280fc498290f66a04d1457016384ad83967edf60444d5810c51748f98bb48a",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/handbag_detail_2.jpg",
+      "sha256": "82ed02ab3723a6a3079b985efd00f82dcdd464281afc63f3afff88cfd799883e",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/jacket.jpg",
+      "sha256": "698a248d019964b44d1432d9480d91014278f7cb208e78fcebbf1f74ddf8ffac",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/laptop.jpg",
+      "sha256": "4a524a402b66cba38c7622305977a8d3af2ee7a3b87fe7873033229ddf954aa4",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/laptop_detail_1.jpg",
+      "sha256": "e848d793ce0d051d4c16c2b09aa8fbda38d47b3d571189b9b5302f6b57a162b2",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/laptop_detail_2.jpg",
+      "sha256": "5347040188e0c7b18692c5639a0db234fe9bc097bcf1a1363f7a1992e6d9b01b",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/pet_carrier.jpg",
+      "sha256": "6d2dd3c75b8dc5237bd943192a45468ca10e9fc376b7f209ad92cac062c03ce5",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/scooter.jpg",
+      "sha256": "4476833d20dd1aaef3a9cbcec4a68444678da3f5b13f6979cd6a5692d5b860d6",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/shoes.jpg",
+      "sha256": "17231a5a1aea1c354108a49d5fb6421c51e0faf03fa5d8791551de0f8b329ede",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/stroller.jpg",
+      "sha256": "ffca88facbd8ef3d4af4c374ad5132a39dad86440d30dde2e1dd569bff69645e",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/stroller_detail_1.jpg",
+      "sha256": "0c049a38bca6604e4c8a3dc06ac7a2ec74af5b6577852e85fe557cd898bc24c6",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/stroller_detail_2.jpg",
+      "sha256": "d0ccc8817e5d340da97cacdd44840e96207fa8adcf17cb663db56812dfde93f6",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/demo_assets/textbook.jpg",
+      "sha256": "90052ee1cc01c6fa86c4bd24f66869ec659bd1942fa6cdb9a9046f56a1a3a5bd",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/domain.py",
+      "sha256": "8548b5359cf8f268b312e1f720a4746cf77c7e872f85081e959a923bbd938d2a",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/editor_ui.py",
+      "sha256": "50279f45c01db3b34485f1ead2fa602f592624603b22ba68dcf63822d48ba7e2",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/governance.py",
+      "sha256": "6025ac89b8fcd6a0156301b335102f9f0b509e285d5bb1139d04b651383f4a3b",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/images.py",
+      "sha256": "9338f74194f348a497e43b977262d9102963d929ad459d5a60d9ea27bbafe01f",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/main.py",
+      "sha256": "bfda8bda4ff783237f6fec4177a40ac9eed80f40d1ebb0a9e6fa308cb733e2e1",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/manage.py",
+      "sha256": "86ca748a79dd1074f05a71c6b5ec3a00256a27be929764c439f78462c6d5d711",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/market_ui.py",
+      "sha256": "f5c3deda9f27b923a108b4c4aa0e009dd1fa72bcb101c0589a503cc0427cd19d",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/message_ui.py",
+      "sha256": "637ec251f82d8ab068f4565c497e36a0a10a98f55fec40c5b314252d55c182b1",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/operations.py",
+      "sha256": "c0cbb529f651f58876b8b32336807e7e308f2b566e412d265a5b91a618c1d771",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/products.py",
+      "sha256": "bf5f9e2d2ffa1a2454bffd46438f8563fd57324214d438b4e9d62e6236581b96",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/products_ui.py",
+      "sha256": "aa1cfaec5aefbb78b2b9171e9ff259228708de2ba959dc377eccba4123156e87",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/pyproject.toml",
+      "sha256": "168f9148290ea0763210fc6f5d7cb4e40e09e645afd3b0c6fed8ad306070d855",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/registration_ui.py",
+      "sha256": "c3728e35e01f88013787e493da35c5f61dfbe2cf98a98da30d51e67f8b56e4d4",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/requirements.txt",
+      "sha256": "f201300b5d0537fd9e6ca55edb4d0222a8bd1fc0ef99ea8d419ddce33375bbde",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/schema.py",
+      "sha256": "b07006a27f3b6c20d7689238655f7fdda1b5e0b8bff80e10624049fb17625551",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/security.py",
+      "sha256": "8a628635f181e985d28d368c937593a625dd1868f63122882a4c7a49e3ff59db",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/seller_ui.py",
+      "sha256": "b05741eabf72428e200eb0e9ccda072b3ad7b6cb3582d118faef848cd71946d5",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_accounts.py",
+      "sha256": "2c86ef0486d8a49420e344ac91c03f0d88efd1eaaa45f4447a26150f1240fa41",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_admin_presentation.py",
+      "sha256": "24365e242571d09f73240d430383abd928ce1a1faba95138c2bcea60a37008fa",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_backup_audit.py",
+      "sha256": "8ae1fd38912d9e92b9f03637a7819f398754994c823b86f9d5c16b65dd2bac41",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_community.py",
+      "sha256": "d8dc4eeccc877a11e003063a5a2042d4e12667c40d1a6f0c2f25a2c661988d7c",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_detail_ui.py",
+      "sha256": "b42c0be42910ce849ec33e859a720ae578a67616e4b1ee1435f5f516a655758b",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_gallery.py",
+      "sha256": "685c128360308cacaff2d94370d6ce651ca9176392558c0c346d66ae95cb1c5e",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_inline_editor.py",
+      "sha256": "d1f2d4960da0ffd62a7a289ac0a8cc7c85d3436717557b13997430145706a151",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_page_state.py",
+      "sha256": "17f5f7cdeda9ca80bfa2d7ef6673c730f0e074b23b0daf2f318fa8f538348197",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_presentation.py",
+      "sha256": "653f50bc3558444e748f6fe8ea14c36e6494a552a033457ed47694ce03ba60b6",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_product_messages.py",
+      "sha256": "a7f299709b6057826e5bcd1f448b338634ce8b34572ebd0ba6d5c20bcdbc2bad",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_reservation_ui.py",
+      "sha256": "31a0f3018329836d59bc97195c9bd585d426bb174f535f6f4d44b6bdad19f5ed",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_ui_runtime.py",
+      "sha256": "6e6d011b0651f3a488a9cb4d4f69c2367a28bee73b628fa5a71c0d8566db7bb2",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/tests/test_workflows.py",
+      "sha256": "b0e3faed48ac4a1a053542d69b36d05dc8f6455dfb1b60f111697815efd03ecd",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/trades.py",
+      "sha256": "55a19c7873f832e68c01a159c05e6bccf75180fa8ba7e7b1b12e82f518200072",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/trades_ui.py",
+      "sha256": "6f11b6f65f1468891cc06f5577e94eb93e724fb3d3b803479e7b9c54d2d8d7c3",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/ui_common.py",
+      "sha256": "6fc9a134eca95130fabe13507c955e7ea0af6dd3420eb15d120bd6cfaf162611",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    },
+    {
+      "path": "code/ui_runtime.py",
+      "sha256": "5b86ffdf9d54cd562a1f6e0b0027ccf335d972e9f4951e869a3262a88af18ded",
+      "matches_worktree_bytes": true,
+      "matches_HEAD_ignoring_CRLF": true
+    }
+  ],
+  "compared_file_count": 84,
+  "report_review": {
+    "pages": 26,
+    "method": "全部页面渲染后逐页阅读；文本抽取的中文映射异常，阅读依据为渲染图。",
+    "historical_test_screenshot": "报告图2显示126项测试通过、198.252秒、Black40文件、Pylint10/10。不是本轮测试结果。",
+    "notification_consistency_followup": {
+      "report_location": "正文第3页表3通知时序行（PDF第5页）",
+      "report_claim": "通知写入失败会一起回滚",
+      "code_location": "code/core.py:138 notify",
+      "observed_implementation": "SAVEPOINT隔离通知插入失败，回滚通知保存点并记录日志，不撤销先前业务更新。",
+      "existing_test": "code/tests/test_workflows.py:test_notification_failure_does_not_undo_confirmation",
+      "classification": "文档与实现不一致，待实验四验证；不计作已确认程序缺陷或三个修复名额。"
+    }
+  },
+  "notes": [
+    "本轮未运行项目、测试或数据库迁移。",
+    "压缩包还包含演示数据库、图片及pyc缓存；原样保留，不导入当前数据目录。",
+    "原实验三报告只读保留，未修改或润色。",
+    "build.ps1位于仓库根目录，未包含在此次ZIP中；后续验证使用仓库构建脚本并说明来源。"
+  ]
+}

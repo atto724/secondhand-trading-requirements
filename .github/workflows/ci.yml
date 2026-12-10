@@ -1,0 +1,32 @@
+# 工作流名称：在 GitHub Actions 页面显示为 lab4-test。
+name: lab4-test
+
+# 任意分支发生 push，或创建/更新 pull request 时自动运行。
+on: [push, pull_request]
+
+jobs:
+  # 单元测试任务：以下步骤按顺序执行，测试失败会使任务失败。
+  test:
+    # 测试使用 tkinter；选用带桌面环境的 Windows runner，避免无显示环境的问题。
+    runs-on: windows-latest
+    steps:
+      # 检出本次触发工作流的仓库代码。
+      - uses: actions/checkout@v4
+
+      # 使用项目支持的 Python 3.11，不依赖开发电脑上的虚拟环境。
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # 在仓库根目录安装项目依赖及 pytest。
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r code/requirements.txt pytest
+
+      # tests 使用 from core import ... 等顶层导入。
+      # 在 code/ 中执行 python -m pytest，才能让 code/ 位于 sys.path 上。
+      # 收集并运行 tests/ 下全部可发现的测试，不限定某个专项测试文件。
+      - name: Run unit tests
+        working-directory: code
+        run: python -m pytest tests -v

@@ -1,0 +1,62 @@
+{
+  "status": "assistant_verified_pending_user_execution_and_commit",
+  "source_commit": "17135b30f03eb40f2e7be3fa56206173f4eb0747",
+  "run": "verification\\lab4\\integration\\20261210T033304-721295Z-assistant",
+  "scenarios": [
+    {
+      "test": "test_lab4_integration.TradingIntegrationTests.test_01_complete_trade_across_modules",
+      "assertion_checkpoints": 47,
+      "all_checkpoint_values_match": true,
+      "details": "verification\\lab4\\integration\\20261210T033304-721295Z-assistant\\test_01_complete_trade_across_modules.json"
+    },
+    {
+      "test": "test_lab4_integration.TradingIntegrationTests.test_02_multiple_intents_confirm_exactly_one",
+      "assertion_checkpoints": 32,
+      "all_checkpoint_values_match": true,
+      "details": "verification\\lab4\\integration\\20261210T033304-721295Z-assistant\\test_02_multiple_intents_confirm_exactly_one.json"
+    },
+    {
+      "test": "test_lab4_integration.TradingIntegrationTests.test_03_early_completion_rejected_then_idempotent",
+      "assertion_checkpoints": 32,
+      "all_checkpoint_values_match": true,
+      "details": "verification\\lab4\\integration\\20261210T033304-721295Z-assistant\\test_03_early_completion_rejected_then_idempotent.json"
+    }
+  ],
+  "required_modules": [
+    "accounts",
+    "security",
+    "catalog",
+    "core",
+    "trades",
+    "database",
+    "operations"
+  ],
+  "each_test_executed_all_required_modules": {
+    "test_lab4_integration.TradingIntegrationTests.test_01_complete_trade_across_modules": true,
+    "test_lab4_integration.TradingIntegrationTests.test_02_multiple_intents_confirm_exactly_one": true,
+    "test_lab4_integration.TradingIntegrationTests.test_03_early_completion_rejected_then_idempotent": true
+  },
+  "sqlite_connections_guarded_to_disposable_root": true,
+  "temporary_directory_removed": true,
+  "regression": {
+    "tests_run": 50,
+    "failed": 0,
+    "suites": [
+      "test_lab4_integration",
+      "test_money",
+      "test_workflows"
+    ],
+    "evidence": "verification\\lab4\\integration\\20261210T033344-665310Z-validation"
+  },
+  "format": {
+    "files_checked": 43,
+    "exit_code": 0
+  },
+  "limits": [
+    "No production source changed in this stage; no new product defect or repair counted.",
+    "Initial administrator role seeded with fixture SQL; other actors and business states use real services.",
+    "Runtime calls include fixture setup. This is not line coverage or GUI acceptance.",
+    "The 50-test regression was run this stage; the earlier 144-test run is historical.",
+    "No release build, CI, fuzzing or student execution claimed."
+  ]
+}

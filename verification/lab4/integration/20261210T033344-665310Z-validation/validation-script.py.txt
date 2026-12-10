@@ -1,0 +1,42 @@
+import json
+import os
+import subprocess
+import sys
+import tempfile
+from datetime import datetime, timezone
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S-%fZ")
+output = root / "verification/lab4/integration" / (stamp + "-validation")
+output.mkdir(parents=True, exist_ok=False)
+bootstrap = '''import sys,unittest
+sys.path.insert(0,"tests")
+suite=unittest.TestSuite(unittest.defaultTestLoader.loadTestsFromName(name) for name in
+    ("test_lab4_integration","test_money","test_workflows"))
+result=unittest.TextTestRunner(verbosity=2).run(suite)
+raise SystemExit(0 if result.wasSuccessful() else 1)
+'''
+commands = {
+    "regression": ([sys.executable, "-B", "-X", "utf8", "-c", bootstrap], root / "code"),
+    "format": ([sys.executable, "-B", str(root / "tools/check_format.py"),
+                *map(str, sorted((root / "code").glob("*.py"))),
+                str(root / "code/tests"), str(root / "verification/lab4/run_integration_checks.py")], root),
+}
+report = {}
+with tempfile.TemporaryDirectory(prefix="lab4-integration-validation-") as temporary:
+    environment = dict(os.environ, TEMP=temporary, TMP=temporary, PYTHONDONTWRITEBYTECODE="1")
+    for name, (argv, cwd) in commands.items():
+        started = datetime.now(timezone.utc)
+        result = subprocess.run(argv, cwd=cwd, env=environment,
+                                capture_output=True, text=True, encoding="utf-8", timeout=180)
+        (output / (name + ".stdout.txt")).write_text(result.stdout, encoding="utf-8")
+        (output / (name + ".stderr.txt")).write_text(result.stderr, encoding="utf-8")
+        report[name] = {"argv": argv, "cwd": str(cwd), "exit_code": result.returncode,
+                        "started_at": started.isoformat(),
+                        "duration_seconds": (datetime.now(timezone.utc)-started).total_seconds()}
+        print(name, result.returncode, result.stdout[-200:], result.stderr[-200:])
+(output / "run.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf-8")
+(output / "validation-script.py.txt").write_bytes(Path(__file__).read_bytes())
+print(output.relative_to(root))
+raise SystemExit(0 if all(item["exit_code"] == 0 for item in report.values()) else 1)

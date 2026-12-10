@@ -1,0 +1,56 @@
+{
+  "regression": {
+    "argv": [
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-c",
+      "import sys,unittest\nsys.path.insert(0,\"tests\")\nsuite=unittest.TestSuite(unittest.defaultTestLoader.loadTestsFromName(name) for name in\n    (\"test_lab4_integration\",\"test_money\",\"test_workflows\"))\nresult=unittest.TextTestRunner(verbosity=2).run(suite)\nraise SystemExit(0 if result.wasSuccessful() else 1)\n"
+    ],
+    "cwd": "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code",
+    "exit_code": 0,
+    "started_at": "2026-12-10T03:33:44.668448+00:00",
+    "duration_seconds": 5.662544
+  },
+  "format": {
+    "argv": [
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\tools\\check_format.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\accounts.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\admin_ui.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\benchmark.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\catalog.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\community.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\core.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\database.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\demo.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\domain.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\editor_ui.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\governance.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\images.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\main.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\manage.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\market_ui.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\message_ui.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\operations.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\products.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\products_ui.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\registration_ui.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\schema.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\security.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\seller_ui.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\trades.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\trades_ui.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\ui_common.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\ui_runtime.py",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\tests",
+      "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\verification\\lab4\\run_integration_checks.py"
+    ],
+    "cwd": "C:\\Users\\12822\\Documents\\secondhand-trading-requirements",
+    "exit_code": 0,
+    "started_at": "2026-12-10T03:33:50.331004+00:00",
+    "duration_seconds": 2.080237
+  }
+}

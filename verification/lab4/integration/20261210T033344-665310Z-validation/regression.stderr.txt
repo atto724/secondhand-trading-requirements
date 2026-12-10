@@ -1,0 +1,55 @@
+test_01_complete_trade_across_modules (test_lab4_integration.TradingIntegrationTests.test_01_complete_trade_across_modules) ... ok
+test_02_multiple_intents_confirm_exactly_one (test_lab4_integration.TradingIntegrationTests.test_02_multiple_intents_confirm_exactly_one) ... ok
+test_03_early_completion_rejected_then_idempotent (test_lab4_integration.TradingIntegrationTests.test_03_early_completion_rejected_then_idempotent) ... ok
+test_m01_decimal_price (test_money.MoneyTests.test_m01_decimal_price) ... ok
+test_m02_whole_yuan (test_money.MoneyTests.test_m02_whole_yuan) ... ok
+test_m03_one_cent (test_money.MoneyTests.test_m03_one_cent) ... ok
+test_m04_maximum_price (test_money.MoneyTests.test_m04_maximum_price) ... ok
+test_m05_surrounding_whitespace (test_money.MoneyTests.test_m05_surrounding_whitespace) ... ok
+test_m06_trailing_fractional_zeros (test_money.MoneyTests.test_m06_trailing_fractional_zeros) ... ok
+test_m07_zero_rejected_by_default (test_money.MoneyTests.test_m07_zero_rejected_by_default) ... ok
+test_m08_zero_allowed_explicitly (test_money.MoneyTests.test_m08_zero_allowed_explicitly) ... ok
+test_m09_negative_price_rejected (test_money.MoneyTests.test_m09_negative_price_rejected) ... ok
+test_m10_above_maximum_rejected (test_money.MoneyTests.test_m10_above_maximum_rejected) ... ok
+test_m11_fraction_of_cent_rejected (test_money.MoneyTests.test_m11_fraction_of_cent_rejected) ... ok
+test_m12_empty_input_rejected (test_money.MoneyTests.test_m12_empty_input_rejected) ... ok
+test_m13_nonnumeric_input_rejected (test_money.MoneyTests.test_m13_nonnumeric_input_rejected) ... ok
+test_m14_nan_rejected (test_money.MoneyTests.test_m14_nan_rejected) ... ok
+test_m15_infinity_rejected (test_money.MoneyTests.test_m15_infinity_rejected) ... ok
+test_m16_long_nonzero_tail_rejected (test_money.MoneyTests.test_m16_long_nonzero_tail_rejected) ... ok
+test_m17_long_nonzero_tail_after_price_rejected (test_money.MoneyTests.test_m17_long_nonzero_tail_after_price_rejected) ... ok
+test_m18_long_zero_tail_accepted (test_money.MoneyTests.test_m18_long_zero_tail_accepted) ... ok
+test_admin_permissions_rechecked (test_workflows.WorkflowTests.test_admin_permissions_rechecked) ... ok
+test_audit_failure_and_export_are_recorded (test_workflows.WorkflowTests.test_audit_failure_and_export_are_recorded) ... ok
+test_bilateral_cancel_restores_publication (test_workflows.WorkflowTests.test_bilateral_cancel_restores_publication) ... ok
+test_combined_search_and_pagination (test_workflows.WorkflowTests.test_combined_search_and_pagination) ... ok
+test_completion_failure_does_not_sell_product (test_workflows.WorkflowTests.test_completion_failure_does_not_sell_product) ... ok
+test_completion_idempotent_and_snapshot_immutable (test_workflows.WorkflowTests.test_completion_idempotent_and_snapshot_immutable) ... ok
+test_confirmation_fault_rolls_back_both_states (test_workflows.WorkflowTests.test_confirmation_fault_rolls_back_both_states) ... ok
+test_contacts_hidden_before_confirm_and_after_completion (test_workflows.WorkflowTests.test_contacts_hidden_before_confirm_and_after_completion) ... ok
+test_database_image_failure_rolls_back_and_cleans (test_workflows.WorkflowTests.test_database_image_failure_rolls_back_and_cleans) ... ok
+test_disabled_seller_restore_does_not_republish (test_workflows.WorkflowTests.test_disabled_seller_restore_does_not_republish) ... ok
+test_edit_published_requires_new_review_and_preserves_history (test_workflows.WorkflowTests.test_edit_published_requires_new_review_and_preserves_history) ... ok
+test_image_success_and_source_independence (test_workflows.WorkflowTests.test_image_success_and_source_independence) ... ok
+test_legacy_empty_draft_requires_repair_or_delete (test_workflows.WorkflowTests.test_legacy_empty_draft_requires_repair_or_delete) ... ok
+test_more_than_five_images_rejected_atomically (test_workflows.WorkflowTests.test_more_than_five_images_rejected_atomically) ... ok
+test_notification_failure_does_not_undo_confirmation (test_workflows.WorkflowTests.test_notification_failure_does_not_undo_confirmation) ... ok
+test_overdue_delivery_remains_reserved (test_workflows.WorkflowTests.test_overdue_delivery_remains_reserved) ... ok
+test_owner_isolation (test_workflows.WorkflowTests.test_owner_isolation) ... ok
+test_required_fields_and_price (test_workflows.WorkflowTests.test_required_fields_and_price) ... ok
+test_restore_into_new_directory_and_refuse_overwrite (test_workflows.WorkflowTests.test_restore_into_new_directory_and_refuse_overwrite) ... ok
+test_review_rejection_and_stale_version (test_workflows.WorkflowTests.test_review_rejection_and_stale_version) ... ok
+test_schema_upgrade_preserves_old_rows (test_workflows.WorkflowTests.test_schema_upgrade_preserves_old_rows) ... ok
+test_second_image_failure_rolls_back_everything (test_workflows.WorkflowTests.test_second_image_failure_rolls_back_everything) ... ok
+test_self_reservation_forbidden_and_retry_idempotent (test_workflows.WorkflowTests.test_self_reservation_forbidden_and_retry_idempotent) ... ok
+test_soft_delete_draft (test_workflows.WorkflowTests.test_soft_delete_draft) ... ok
+test_timeout_boundary_and_fresh_request (test_workflows.WorkflowTests.test_timeout_boundary_and_fresh_request) ... ok
+test_twenty_concurrent_confirmations_only_one_succeeds (test_workflows.WorkflowTests.test_twenty_concurrent_confirmations_only_one_succeeds) ... ok
+test_violation_cancellation_never_republishes (test_workflows.WorkflowTests.test_violation_cancellation_never_republishes) ... ok
+test_waiting_blocks_edit_and_delist (test_workflows.WorkflowTests.test_waiting_blocks_edit_and_delist) ... ok
+test_zero_cohort_statistics_and_backup_restore (test_workflows.WorkflowTests.test_zero_cohort_statistics_and_backup_restore) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 5.387s
+
+OK

@@ -1,0 +1,8 @@
+test_01_complete_trade_across_modules (test_lab4_integration.TradingIntegrationTests.test_01_complete_trade_across_modules) ... ok
+test_02_multiple_intents_confirm_exactly_one (test_lab4_integration.TradingIntegrationTests.test_02_multiple_intents_confirm_exactly_one) ... ok
+test_03_early_completion_rejected_then_idempotent (test_lab4_integration.TradingIntegrationTests.test_03_early_completion_rejected_then_idempotent) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.071s
+
+OK

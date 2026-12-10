@@ -1,0 +1,398 @@
+{
+  "test": "test_lab4_integration.TradingIntegrationTests.test_03_early_completion_rejected_then_idempotent",
+  "database": "C:\\Users\\12822\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{8fabd6d1-bfeb-4f10-a1e5-0947da63a8ce}\\Temp\\lab4-integration-7csazoe0\\tmppw93x6br\\fixture.db",
+  "statistics_dates_utc8": [
+    "2026-12-09",
+    "2026-12-11"
+  ],
+  "observations": [
+    {
+      "step": "login_seller",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "default_roles_seller",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "login_buyer",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "step": "default_roles_buyer",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "login_other",
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "step": "default_roles_other",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "login_admin",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "step": "default_roles_admin",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "yuan_to_cents",
+      "actual": 1990,
+      "expected": 1990
+    },
+    {
+      "step": "draft",
+      "actual": [
+        "draft"
+      ],
+      "expected": [
+        "draft"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "draft_not_public",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "step": "submitted",
+      "actual": [
+        "pending_review"
+      ],
+      "expected": [
+        "pending_review"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "pending_not_public",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "step": "published",
+      "actual": [
+        "published"
+      ],
+      "expected": [
+        "published"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "public_search",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "step": "early_completion_exception",
+      "actual": "ValueError",
+      "expected": "ValueError"
+    },
+    {
+      "step": "early_completion_state_unchanged",
+      "actual": [
+        "reserved",
+        "confirmed"
+      ],
+      "expected": [
+        "reserved",
+        "confirmed"
+      ]
+    },
+    {
+      "step": "statistics_timezone",
+      "actual": "Asia/Shanghai（UTC+8）",
+      "expected": "Asia/Shanghai（UTC+8）"
+    },
+    {
+      "step": "no_sale_after_rejection",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "failed_attempt_audited",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "normal_completion",
+      "actual": [
+        "sold",
+        "completed"
+      ],
+      "expected": [
+        "sold",
+        "completed"
+      ]
+    },
+    {
+      "step": "statistics_timezone",
+      "actual": "Asia/Shanghai（UTC+8）",
+      "expected": "Asia/Shanghai（UTC+8）"
+    },
+    {
+      "step": "sale_after_normal_completion",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "one_success_before_retry",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "retry_state_unchanged",
+      "actual": [
+        "sold",
+        "completed"
+      ],
+      "expected": [
+        "sold",
+        "completed"
+      ]
+    },
+    {
+      "step": "statistics_timezone",
+      "actual": "Asia/Shanghai（UTC+8）",
+      "expected": "Asia/Shanghai（UTC+8）"
+    },
+    {
+      "step": "retry_no_extra_sale",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "retry_no_extra_success_audit",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "retry_no_extra_notifications",
+      "actual": {
+        "seller": [
+          {
+            "id": 8,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "completed",
+            "content": "买家已确认完成，交易已成交。",
+            "created_at": "2026-12-10T03:33:08.030Z",
+            "is_read": 0
+          },
+          {
+            "id": 6,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "delivered",
+            "content": "卖家已登记交付，等待买家确认。",
+            "created_at": "2026-12-10T03:33:08.025Z",
+            "is_read": 0
+          },
+          {
+            "id": 4,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "confirmed",
+            "content": "卖家已确认预约，可在预约详情查看交易电话。",
+            "created_at": "2026-12-10T03:33:07.999Z",
+            "is_read": 0
+          },
+          {
+            "id": 2,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "reservation",
+            "content": "收到新的商品预约。",
+            "created_at": "2026-12-10T03:33:07.993Z",
+            "is_read": 0
+          },
+          {
+            "id": 1,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": null,
+            "event_type": "review",
+            "content": "商品审核：published。",
+            "created_at": "2026-12-10T03:33:07.980Z",
+            "is_read": 0
+          }
+        ],
+        "buyer": [
+          {
+            "id": 7,
+            "receiver_id": 2,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "completed",
+            "content": "买家已确认完成，交易已成交。",
+            "created_at": "2026-12-10T03:33:08.030Z",
+            "is_read": 0
+          },
+          {
+            "id": 5,
+            "receiver_id": 2,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "delivered",
+            "content": "卖家已登记交付，等待买家确认。",
+            "created_at": "2026-12-10T03:33:08.025Z",
+            "is_read": 0
+          },
+          {
+            "id": 3,
+            "receiver_id": 2,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "confirmed",
+            "content": "卖家已确认预约，可在预约详情查看交易电话。",
+            "created_at": "2026-12-10T03:33:07.999Z",
+            "is_read": 0
+          }
+        ]
+      },
+      "expected": {
+        "seller": [
+          {
+            "id": 8,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "completed",
+            "content": "买家已确认完成，交易已成交。",
+            "created_at": "2026-12-10T03:33:08.030Z",
+            "is_read": 0
+          },
+          {
+            "id": 6,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "delivered",
+            "content": "卖家已登记交付，等待买家确认。",
+            "created_at": "2026-12-10T03:33:08.025Z",
+            "is_read": 0
+          },
+          {
+            "id": 4,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "confirmed",
+            "content": "卖家已确认预约，可在预约详情查看交易电话。",
+            "created_at": "2026-12-10T03:33:07.999Z",
+            "is_read": 0
+          },
+          {
+            "id": 2,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "reservation",
+            "content": "收到新的商品预约。",
+            "created_at": "2026-12-10T03:33:07.993Z",
+            "is_read": 0
+          },
+          {
+            "id": 1,
+            "receiver_id": 1,
+            "product_id": 1,
+            "reservation_id": null,
+            "event_type": "review",
+            "content": "商品审核：published。",
+            "created_at": "2026-12-10T03:33:07.980Z",
+            "is_read": 0
+          }
+        ],
+        "buyer": [
+          {
+            "id": 7,
+            "receiver_id": 2,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "completed",
+            "content": "买家已确认完成，交易已成交。",
+            "created_at": "2026-12-10T03:33:08.030Z",
+            "is_read": 0
+          },
+          {
+            "id": 5,
+            "receiver_id": 2,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "delivered",
+            "content": "卖家已登记交付，等待买家确认。",
+            "created_at": "2026-12-10T03:33:08.025Z",
+            "is_read": 0
+          },
+          {
+            "id": 3,
+            "receiver_id": 2,
+            "product_id": 1,
+            "reservation_id": 1,
+            "event_type": "confirmed",
+            "content": "卖家已确认预约，可在预约详情查看交易电话。",
+            "created_at": "2026-12-10T03:33:07.999Z",
+            "is_read": 0
+          }
+        ]
+      }
+    }
+  ]
+}

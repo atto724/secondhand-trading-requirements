@@ -1,0 +1,309 @@
+{
+  "test": "test_lab4_integration.TradingIntegrationTests.test_01_complete_trade_across_modules",
+  "database": "C:\\Users\\12822\\AppData\\Local\\Temp\\lab4-integration-99b2xdfx\\tmpz9rx4nji\\fixture.db",
+  "statistics_dates_utc8": [
+    "2026-12-09",
+    "2026-12-11"
+  ],
+  "observations": [
+    {
+      "step": "login_seller",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "default_roles_seller",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "login_buyer",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "step": "default_roles_buyer",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "login_other",
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "step": "default_roles_other",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "login_admin",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "step": "default_roles_admin",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "yuan_to_cents",
+      "actual": 1990,
+      "expected": 1990
+    },
+    {
+      "step": "draft",
+      "actual": [
+        "draft"
+      ],
+      "expected": [
+        "draft"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "draft_not_public",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "step": "submitted",
+      "actual": [
+        "pending_review"
+      ],
+      "expected": [
+        "pending_review"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "pending_not_public",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "step": "published",
+      "actual": [
+        "published"
+      ],
+      "expected": [
+        "published"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "public_search",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "step": "intent_does_not_lock",
+      "actual": [
+        "published",
+        "waiting"
+      ],
+      "expected": [
+        "published",
+        "waiting"
+      ]
+    },
+    {
+      "step": "snapshot_price",
+      "actual": 1990,
+      "expected": 1990
+    },
+    {
+      "step": "snapshot_title",
+      "actual": "集成测试图书",
+      "expected": "集成测试图书"
+    },
+    {
+      "step": "confirmed_pair",
+      "actual": [
+        "reserved",
+        "confirmed"
+      ],
+      "expected": [
+        "reserved",
+        "confirmed"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "reserved_not_in_public_search",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "step": "delivery_not_completion",
+      "actual": [
+        "reserved",
+        "delivered"
+      ],
+      "expected": [
+        "reserved",
+        "delivered"
+      ]
+    },
+    {
+      "step": "statistics_timezone",
+      "actual": "Asia/Shanghai（UTC+8）",
+      "expected": "Asia/Shanghai（UTC+8）"
+    },
+    {
+      "step": "no_sale_before_buyer_confirmation",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "completed_pair",
+      "actual": [
+        "sold",
+        "completed"
+      ],
+      "expected": [
+        "sold",
+        "completed"
+      ]
+    },
+    {
+      "step": "snapshot_unchanged",
+      "actual": "{\"id\": 1, \"seller_id\": 1, \"category_id\": 1, \"title\": \"集成测试图书\", \"description\": \"课程集成测试临时商品\", \"price_cents\": 1990, \"status\": \"published\", \"version\": 1, \"created_at\": \"2026-12-10T03:40:01.760Z\", \"updated_at\": \"2026-12-10T03:40:01.773Z\", \"first_published_at\": \"2026-12-10T03:40:01.773Z\", \"sold_at\": null, \"condition_label\": \"未注明\", \"shipping\": \"线下自提\", \"negotiable\": 0, \"blocked\": 0, \"deleted\": 0, \"images\": []}",
+      "expected": "{\"id\": 1, \"seller_id\": 1, \"category_id\": 1, \"title\": \"集成测试图书\", \"description\": \"课程集成测试临时商品\", \"price_cents\": 1990, \"status\": \"published\", \"version\": 1, \"created_at\": \"2026-12-10T03:40:01.760Z\", \"updated_at\": \"2026-12-10T03:40:01.773Z\", \"first_published_at\": \"2026-12-10T03:40:01.773Z\", \"sold_at\": null, \"condition_label\": \"未注明\", \"shipping\": \"线下自提\", \"negotiable\": 0, \"blocked\": 0, \"deleted\": 0, \"images\": []}"
+    },
+    {
+      "step": "seller_received_confirmed",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "seller_received_delivered",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "seller_received_completed",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "buyer_received_confirmed",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "buyer_received_delivered",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "buyer_received_completed",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "statistics_timezone",
+      "actual": "Asia/Shanghai（UTC+8）",
+      "expected": "Asia/Shanghai（UTC+8）"
+    },
+    {
+      "step": "one_sale",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "one_completion_audit",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "audit_register",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "step": "audit_login",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "step": "audit_save_product",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "step": "audit_submit_review",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "step": "audit_review_approved",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "step": "audit_reserve",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "step": "audit_confirm_reservation",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "step": "audit_deliver",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "step": "audit_complete",
+      "actual": true,
+      "expected": true
+    }
+  ]
+}

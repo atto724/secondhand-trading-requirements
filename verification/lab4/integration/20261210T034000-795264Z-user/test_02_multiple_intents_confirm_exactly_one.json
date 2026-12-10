@@ -1,0 +1,250 @@
+{
+  "test": "test_lab4_integration.TradingIntegrationTests.test_02_multiple_intents_confirm_exactly_one",
+  "database": "C:\\Users\\12822\\AppData\\Local\\Temp\\lab4-integration-99b2xdfx\\tmp1oewgb1a\\fixture.db",
+  "statistics_dates_utc8": [
+    "2026-12-09",
+    "2026-12-11"
+  ],
+  "observations": [
+    {
+      "step": "login_seller",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "default_roles_seller",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "login_buyer",
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "step": "default_roles_buyer",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "login_other",
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "step": "default_roles_other",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "login_admin",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "step": "default_roles_admin",
+      "actual": [
+        "buyer",
+        "seller"
+      ],
+      "expected": [
+        "buyer",
+        "seller"
+      ]
+    },
+    {
+      "step": "yuan_to_cents",
+      "actual": 1990,
+      "expected": 1990
+    },
+    {
+      "step": "draft",
+      "actual": [
+        "draft"
+      ],
+      "expected": [
+        "draft"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "draft_not_public",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "step": "submitted",
+      "actual": [
+        "pending_review"
+      ],
+      "expected": [
+        "pending_review"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "pending_not_public",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "step": "published",
+      "actual": [
+        "published"
+      ],
+      "expected": [
+        "published"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "step": "public_search",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "step": "distinct_intents",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "step": "first_waiting",
+      "actual": [
+        "published",
+        "waiting"
+      ],
+      "expected": [
+        "published",
+        "waiting"
+      ]
+    },
+    {
+      "step": "second_waiting",
+      "actual": [
+        "published",
+        "waiting"
+      ],
+      "expected": [
+        "published",
+        "waiting"
+      ]
+    },
+    {
+      "step": "selected_confirmed",
+      "actual": [
+        "reserved",
+        "confirmed"
+      ],
+      "expected": [
+        "reserved",
+        "confirmed"
+      ]
+    },
+    {
+      "step": "other_expired",
+      "actual": [
+        "reserved",
+        "expired"
+      ],
+      "expected": [
+        "reserved",
+        "expired"
+      ]
+    },
+    {
+      "step": "other_notified",
+      "actual": [
+        "expired"
+      ],
+      "expected": [
+        "expired"
+      ]
+    },
+    {
+      "step": "selected_notified",
+      "actual": [
+        "confirmed"
+      ],
+      "expected": [
+        "confirmed"
+      ]
+    },
+    {
+      "step": "search_count_matches_rows",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "reserved_removed_from_public",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "step": "buyer_reservation_query",
+      "actual": [
+        "confirmed"
+      ],
+      "expected": [
+        "confirmed"
+      ]
+    },
+    {
+      "step": "other_reservation_query",
+      "actual": [
+        "expired"
+      ],
+      "expected": [
+        "expired"
+      ]
+    },
+    {
+      "step": "statistics_timezone",
+      "actual": "Asia/Shanghai（UTC+8）",
+      "expected": "Asia/Shanghai（UTC+8）"
+    },
+    {
+      "step": "reservation_is_not_sale",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "step": "one_confirmation_audit",
+      "actual": 1,
+      "expected": 1
+    }
+  ]
+}

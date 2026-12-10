@@ -1,0 +1,24 @@
+{
+  "recorded_at": "2026-12-10T09:43:10+08:00",
+  "source": "用户亲自执行verify_bandit_sample.py后的终端截图",
+  "screenshot": "verification/lab4/bandit-user-validation.png",
+  "screenshot_sha256": "ccc1c7bc7c45c3cdfe059c976d11857635ae252a8dc0053df9cd04d1b8951e9d",
+  "observed": {
+    "report_ordinals": [
+      1,
+      2,
+      4,
+      11,
+      12
+    ],
+    "passed": 5,
+    "total": 5,
+    "production_database_used": false,
+    "original_database_path_restored": true
+  },
+  "comparison": "5项核查结果与bandit-sample-validation.json一致。",
+  "interpretation": "支持所选5条告警的误报判断；不是全部12条告警的结论，不构成安全性穷尽证明或全量回归。",
+  "exit_code": "截图未单独显示用户执行退出码，不补造。",
+  "user_review_note": "已收到用户实际运行结果；不据截图声称用户已完成全部源码审阅、独立判断或报告书写。",
+  "source_change_note": "本阶段仅新增分析证据及验证辅助脚本，未修复生产源码，未植入缺陷。"
+}

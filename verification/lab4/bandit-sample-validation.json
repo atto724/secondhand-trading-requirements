@@ -1,0 +1,35 @@
+{
+  "fixture": "Existing WorkflowTests setup; per-check TemporaryDirectory SQLite database",
+  "original_database_path_restored": true,
+  "production_database_used": false,
+  "checks": [
+    {
+      "report_ordinal": 1,
+      "passed": true,
+      "observation": "Keyword treated as data; non-allowlisted sort rejected; private draft not returned."
+    },
+    {
+      "report_ordinal": 2,
+      "passed": true,
+      "observation": "IN placeholders bind database IDs; only loaded incoming messages marked read."
+    },
+    {
+      "report_ordinal": 4,
+      "passed": true,
+      "observation": "Two constant table names; actor bound as a value; other recipients unchanged."
+    },
+    {
+      "report_ordinal": 11,
+      "passed": true,
+      "observation": "Scope selects constant WHERE fragments; invalid scope and non-admin access rejected."
+    },
+    {
+      "report_ordinal": 12,
+      "passed": true,
+      "observation": "The flagged string is a display label, not a credential; password display is redacted."
+    }
+  ],
+  "passed": 5,
+  "total": 5,
+  "limitation": "Targeted checks plus source data-flow review; not an exhaustive security proof or a full regression run."
+}

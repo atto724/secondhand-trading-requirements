@@ -1,0 +1,68 @@
+{
+  "recorded_at": "2026-12-10T09:41:48+08:00",
+  "bandit_version": "1.9.4",
+  "code_commit": "f8ca7893d5e3bf5879ae69dc5ac48d95c2460472",
+  "raw_report": "verification/lab4/bandit-baseline.json",
+  "raw_report_sha256": "e2cbbbe0228dc4c704a8db73d2382280a19d4a9e33e8a34a44ba8903068316ae",
+  "scan_summary": {
+    "selected_files": 27,
+    "reported_files": 27,
+    "issues": 12,
+    "by_rule": {
+      "B608": 10,
+      "B105": 2
+    },
+    "by_severity": {
+      "MEDIUM": 10,
+      "LOW": 2
+    },
+    "file_errors": []
+  },
+  "scan_exit_code": 1,
+  "selection": {
+    "method": "目的性抽样：覆盖全部2类规则，并选取排序白名单、IN占位符、固定表名、权限范围固定片段与显示标签5种上下文；不是随机抽样。",
+    "evaluated_report_ordinals": [
+      1,
+      2,
+      4,
+      11,
+      12
+    ],
+    "evaluated_count": 5,
+    "true_positives": 0,
+    "false_positives": 5,
+    "unassessed_report_ordinals": [
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "unassessed_count": 7
+  },
+  "sample_false_report_proportion": {
+    "formula": "FP/(TP+FP)",
+    "numerator": 5,
+    "denominator": 5,
+    "value": 1.0,
+    "meaning": "仅所选报告中的误报比例（5/5），不是所有12条告警的结论，也不是统计学FP/(FP+TN)。真实负例TN总数未建立，后者不可计算。"
+  },
+  "validation": {
+    "script": "verification/lab4/verify_bandit_sample.py",
+    "results": "verification/lab4/bandit-sample-validation.json",
+    "checks_passed": 5,
+    "checks_total": 5,
+    "database_scope": "每项使用TemporaryDirectory中的SQLite库；原业务库和两套演示库未作为验证目标。",
+    "scope_limit": "有针对性的反例输入与隔离性检查加源码数据流核对，不是安全性穷尽证明、全量回归或课程集成测试已完成证明。"
+  },
+  "installation_note": "用户截图显示Successfully installed bandit-1.9.4。末尾NativeCommandError伴随pip更新notice；实际可导入并完成27文件扫描，未因此重装或升级pip。安装过程退出码没有单独保留，不补造。",
+  "production_changes": "",
+  "current_actual_defect_count": 1,
+  "defect_note": "大模型LLM-001仍未修复；这5条误报不计入缺陷修复数量。",
+  "sources": [
+    "https://bandit.readthedocs.io/en/latest/plugins/b608_hardcoded_sql_expressions.html",
+    "https://bandit.readthedocs.io/en/latest/plugins/b105_hardcoded_password_string.html"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "decision_date": "2026-12-10",
+  "selected_tool": "Bandit",
+  "user_choice": "Bandit吧",
+  "assignment_route": "依据实验四2.1第3项：因项目语言、规模或特性无法适用形式化工具时，另选一种静态分析工具。",
+  "three_analysis_routes": ["Pylint", "本聊天Codex大模型分析", "Bandit（替代形式化工具）"],
+  "feasibility_assessment": {
+    "method": "官方文档与实际代码特性对照，未安装或运行ESBMC，不伪造工具失败输出。",
+    "observations": [
+      "ESBMC具有Python前端，不能以Python语言为由笼统认定不可用。",
+      "ESBMC官方限制页列出Decimal舍入模式与上下文操作的支持限制。本次LLM-001依赖CPython Decimal上下文舍入语义。",
+      "项目同时使用SQLite事务、Tkinter事件界面、时区日期运算及后台线程；直接覆盖整个应用需要额外建模与等价性论证。",
+      "局部纯函数或抽象状态机仍可尝试形式化验证；不能将抽象模型的结果当作实际GUI、数据库和Decimal运行语义的完整证明。"
+    ],
+    "conclusion": "本次以保留上述适用性说明的Bandit安全扫描作为第三路分析；不是宣称所有形式化工具均不支持本项目。"
+  },
+  "scan_plan": {
+    "scope": "code目录顶层27个Python文件，与首次Pylint扫描一致；不递归扫描虚拟环境、数据库、素材和测试。",
+    "configuration": "默认规则集，所有严重性与置信度，使用--ignore-nosec显式不忽略代码内nosec标记。",
+    "evidence": "保留实际版本、完整命令参数、源码SHA-256、原始JSON报告、stderr与真实退出码；记录所有告警，再至多选5条评估。",
+    "result_status": "尚未安装或执行扫描；不预填结果。"
+  },
+  "sources_accessed_on": "2026-12-10",
+  "sources": [
+    "https://esbmc.github.io/docs/python/limitations/",
+    "https://esbmc.github.io/docs/python/supported-features/",
+    "https://bandit.readthedocs.io/en/latest/start.html",
+    "https://bandit.readthedocs.io/en/latest/man/bandit.html"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "command": ".\\code\\.venv\\Scripts\\python.exe -X utf8 verification/lab4/verify_bandit_sample.py",
+  "exit_code": 0,
+  "scope": "5个抽样告警的隔离核查；不是完整回归，也不作为课程五模块集成测试的已完成证据。"
+}

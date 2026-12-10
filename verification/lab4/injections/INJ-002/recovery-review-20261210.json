@@ -1,0 +1,25 @@
+{
+  "kind": "read_only_review_of_previous_run",
+  "evidence": "verification\\lab4\\injections\\INJ-002\\20261210T103854-997702",
+  "test_exit_codes": {
+    "before": 0,
+    "injected": 1,
+    "repaired": 0
+  },
+  "pylint_target_report_count": 0,
+  "bandit_target_report_count": 1,
+  "source_hash_mismatches": [],
+  "checks": {
+    "source_hashes_match": true,
+    "runner_hash_matches": true,
+    "helper_hash_matches": true,
+    "exit_codes_match": true,
+    "saved_checks_passed": true,
+    "pylint_raw_matches": true,
+    "bandit_counts_match": true,
+    "bandit_target_matches": true,
+    "restored_source_matches": true
+  },
+  "all_checks_passed": true,
+  "note": "Reads saved files only; does not rerun tests/scanners, import project code, connect to databases, or establish student review. Original evidence is not overwritten."
+}

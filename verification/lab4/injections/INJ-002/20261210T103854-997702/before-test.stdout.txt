@@ -1,0 +1,37 @@
+{
+  "observations": [
+    {
+      "case": "apostrophe",
+      "keyword": "O'Reilly",
+      "expected_ids": [
+        3
+      ],
+      "actual_ids": [
+        3
+      ],
+      "actual_count": 1
+    },
+    {
+      "case": "predicate",
+      "keyword": "missing')>0 OR 1=1 OR instr(title,'missing",
+      "expected_ids": [],
+      "actual_ids": [],
+      "actual_count": 0
+    },
+    {
+      "case": "ordinary",
+      "keyword": "lamp",
+      "expected_ids": [
+        1
+      ],
+      "actual_ids": [
+        1
+      ],
+      "actual_count": 1
+    }
+  ],
+  "fixture_rows": 4,
+  "allowed_database": "C:\\Users\\12822\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{e539095e-5959-4627-82e4-3cfceb02470f}\\Temp\\lab4-inj002-5tyxcwbv\\before\\fixture.db",
+  "database_connections": 6,
+  "production_database_used": false
+}

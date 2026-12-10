@@ -1,0 +1,42 @@
+test_apostrophe_is_data (__main__.SearchIsolationTests.test_apostrophe_is_data) ... ERROR
+test_keyword_cannot_change_predicate (__main__.SearchIsolationTests.test_keyword_cannot_change_predicate) ... FAIL
+test_ordinary_keyword (__main__.SearchIsolationTests.test_ordinary_keyword) ... ok
+
+======================================================================
+ERROR: test_apostrophe_is_data (__main__.SearchIsolationTests.test_apostrophe_is_data)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\12822\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{e539095e-5959-4627-82e4-3cfceb02470f}\Temp\lab4-inj002-5tyxcwbv\injected\probe.py", line 54, in test_apostrophe_is_data
+    self.check_keyword("apostrophe", "O'Reilly", [3])
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\12822\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{e539095e-5959-4627-82e4-3cfceb02470f}\Temp\lab4-inj002-5tyxcwbv\injected\probe.py", line 38, in check_keyword
+    rows, count = catalog.search_products(2, keyword=keyword)
+                  ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\12822\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{e539095e-5959-4627-82e4-3cfceb02470f}\Temp\lab4-inj002-5tyxcwbv\injected\catalog.py", line 353, in search_products
+    count = connection.execute("SELECT COUNT(*)" + base, values).fetchone()[0]
+            ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: near "Reilly": syntax error
+
+======================================================================
+FAIL: test_keyword_cannot_change_predicate (__main__.SearchIsolationTests.test_keyword_cannot_change_predicate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\12822\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{e539095e-5959-4627-82e4-3cfceb02470f}\Temp\lab4-inj002-5tyxcwbv\injected\probe.py", line 57, in test_keyword_cannot_change_predicate
+    self.check_keyword("predicate", "missing')>0 OR 1=1 OR instr(title,'missing", [])
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\12822\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{e539095e-5959-4627-82e4-3cfceb02470f}\Temp\lab4-inj002-5tyxcwbv\injected\probe.py", line 45, in check_keyword
+    self.assertEqual(ids,expected_ids)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [1, 2, 3] != []
+
+First list contains 3 additional elements.
+First extra element 0:
+1
+
+- [1, 2, 3]
++ []
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.013s
+
+FAILED (failures=1, errors=1)

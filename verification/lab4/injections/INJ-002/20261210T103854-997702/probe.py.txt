@@ -1,0 +1,64 @@
+import json
+import sys
+import unittest
+from contextlib import closing
+from pathlib import Path
+
+import database
+import catalog
+
+expected_database = Path(__file__).resolve().parent / "fixture.db"
+database.DATABASE_PATH = expected_database
+connections = []
+def guard_database(event, args):
+    if event == "sqlite3.connect":
+        path = Path(args[0]).resolve()
+        if path != expected_database:
+            raise RuntimeError("Only the disposable fixture database is allowed")
+        connections.append(str(path))
+sys.addaudithook(guard_database)
+database.initialize_database()
+with closing(database.connect_database()) as connection:
+    with connection:
+        connection.executemany(
+            "INSERT INTO accounts(id,username,phone,password_hash) VALUES(?,?,?,?)",
+            [(1,"fixture_seller","13800000001","fixture-only"),
+             (2,"fixture_reader","13800000002","fixture-only")])
+        connection.executemany(
+            "INSERT INTO products(id,seller_id,title,description,price_cents,status) "
+            "VALUES(?,1,?,'fixture description',100,?)",
+            [(1,"reading lamp","published"), (2,"wooden table","published"),
+             (3,"O'Reilly book","published"), (4,"private draft","draft")])
+
+observations = []
+class SearchIsolationTests(unittest.TestCase):
+    def check_keyword(self, label, keyword, expected_ids):
+        row = {"case":label,"keyword":keyword,"expected_ids":expected_ids}
+        try:
+            rows, count = catalog.search_products(2, keyword=keyword)
+        except Exception as error:
+            row.update({"error_type":type(error).__name__,"error":str(error)})
+            raise
+        else:
+            ids = sorted(item["id"] for item in rows)
+            row.update({"actual_ids":ids,"actual_count":count})
+            self.assertEqual(ids,expected_ids)
+            self.assertEqual(count,len(expected_ids))
+        finally:
+            observations.append(row)
+
+    def test_ordinary_keyword(self):
+        self.check_keyword("ordinary", "lamp", [1])
+
+    def test_apostrophe_is_data(self):
+        self.check_keyword("apostrophe", "O'Reilly", [3])
+
+    def test_keyword_cannot_change_predicate(self):
+        self.check_keyword("predicate", "missing')>0 OR 1=1 OR instr(title,'missing", [])
+
+result = unittest.main(verbosity=2, exit=False).result
+print(json.dumps({"observations":observations,"fixture_rows":4,
+                  "allowed_database":str(expected_database),
+                  "database_connections":len(connections),
+                  "production_database_used":False},ensure_ascii=False,indent=2))
+raise SystemExit(0 if result.wasSuccessful() else 1)

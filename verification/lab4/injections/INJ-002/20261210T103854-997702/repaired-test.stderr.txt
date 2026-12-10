@@ -1,0 +1,8 @@
+test_apostrophe_is_data (__main__.SearchIsolationTests.test_apostrophe_is_data) ... ok
+test_keyword_cannot_change_predicate (__main__.SearchIsolationTests.test_keyword_cannot_change_predicate) ... ok
+test_ordinary_keyword (__main__.SearchIsolationTests.test_ordinary_keyword) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.010s
+
+OK

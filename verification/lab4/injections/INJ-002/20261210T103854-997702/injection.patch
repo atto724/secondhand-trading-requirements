@@ -1,0 +1,15 @@
+--- a/code/catalog.py
++++ b/code/catalog.py
+@@ -332,8 +332,10 @@
+             clauses.append("p.seller_id=?")
+             values.append(seller_id)
+         if keyword.strip():
+-            clauses.append("(instr(p.title,?)>0 OR instr(p.description,?)>0)")
+-            values += [keyword.strip(), keyword.strip()]
++            clauses.append(
++                f"p.id IN (SELECT id FROM products WHERE instr(title,'{keyword.strip()}')>0 "
++                f"OR instr(description,'{keyword.strip()}')>0)"
++            )
+         if category_id is not None:
+             clauses.append("p.category_id=?")
+             values.append(category_id)

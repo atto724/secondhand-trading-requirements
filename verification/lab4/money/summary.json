@@ -1,0 +1,281 @@
+{
+  "finding": "LLM-001",
+  "origin": "original project defect; not injected",
+  "status": "fixed_in_working_tree_pending_student_review_and_git_commit",
+  "root_cause": "Decimal multiplication rounds under the active context before checking cents.",
+  "fix": "Construct a Decimal with exponent + 2 without arithmetic rounding; handle zero explicitly.",
+  "before": {
+    "directory": "verification\\lab4\\money\\20261210T030727-793206Z-before",
+    "passed": 16,
+    "failed": 2,
+    "exit_code": 1
+  },
+  "after": {
+    "directory": "verification\\lab4\\money\\20261210T030749-629026Z-after",
+    "passed": 18,
+    "failed": 0,
+    "exit_code": 0
+  },
+  "test_source_identical_before_after": true,
+  "per_test": [
+    {
+      "method": "test_m01_decimal_price",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m02_whole_yuan",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m03_one_cent",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m04_maximum_price",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m05_surrounding_whitespace",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m06_trailing_fractional_zeros",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m07_zero_rejected_by_default",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m08_zero_allowed_explicitly",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m09_negative_price_rejected",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m10_above_maximum_rejected",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m11_fraction_of_cent_rejected",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m12_empty_input_rejected",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m13_nonnumeric_input_rejected",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m14_nan_rejected",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m15_infinity_rejected",
+      "before": "ok",
+      "after": "ok"
+    },
+    {
+      "method": "test_m16_long_nonzero_tail_rejected",
+      "before": "FAIL",
+      "after": "ok"
+    },
+    {
+      "method": "test_m17_long_nonzero_tail_after_price_rejected",
+      "before": "FAIL",
+      "after": "ok"
+    },
+    {
+      "method": "test_m18_long_zero_tail_accepted",
+      "before": "ok",
+      "after": "ok"
+    }
+  ],
+  "regression": {
+    "directory": "verification\\lab4\\money\\20261210T030817-372979Z-regression",
+    "tests": 144,
+    "seconds": 146.405,
+    "exit_code": 0
+  },
+  "checks": {
+    "format_exit_code": 0,
+    "pylint_exit_code": 0,
+    "pylint_command": "python -B -X utf8 -m pylint --persistent=n code top-level 27 Python files; cwd=code",
+    "format_command": "python tools/check_format.py code top-level Python files and code/tests"
+  },
+  "current_source_sha256": {
+    "code\\accounts.py": "0c106646cbe4551254674b2fd5dbb59a3eeb2f34bf36294251aea171326dc154",
+    "code\\admin_ui.py": "a71ec7da37854eb8baeb15ff31c67082e951c1793c65af30e50fe0e9ca56fd07",
+    "code\\benchmark.py": "22366b7b3db5fe5548f0d2e4ed3af1c3b765c3a0de7cc7a1b1137c994ded3169",
+    "code\\catalog.py": "1c1b2782174f6e6a1ff58cdfc7881d46f4ac1d9600a81a76db1ca76dbb663158",
+    "code\\community.py": "3c100e32fea1e64d0fa36af35fbf9aa96bc3768deae10034a3b35f71d76bee0c",
+    "code\\core.py": "98f0b17d3abc687ae97f348e8d0f5cd596abbb281301bd97267c4578279e485f",
+    "code\\database.py": "2cc00206843e67b47b84ec680137c8a97c8bdfb0b224c5330381e31c7f43a7f1",
+    "code\\demo.py": "c9a9edbe16af2410450c5d70645ad26ae59ff06f9566f4cf6edf7c9c6a976743",
+    "code\\domain.py": "8548b5359cf8f268b312e1f720a4746cf77c7e872f85081e959a923bbd938d2a",
+    "code\\editor_ui.py": "50279f45c01db3b34485f1ead2fa602f592624603b22ba68dcf63822d48ba7e2",
+    "code\\governance.py": "6025ac89b8fcd6a0156301b335102f9f0b509e285d5bb1139d04b651383f4a3b",
+    "code\\images.py": "9338f74194f348a497e43b977262d9102963d929ad459d5a60d9ea27bbafe01f",
+    "code\\main.py": "bfda8bda4ff783237f6fec4177a40ac9eed80f40d1ebb0a9e6fa308cb733e2e1",
+    "code\\manage.py": "86ca748a79dd1074f05a71c6b5ec3a00256a27be929764c439f78462c6d5d711",
+    "code\\market_ui.py": "f5c3deda9f27b923a108b4c4aa0e009dd1fa72bcb101c0589a503cc0427cd19d",
+    "code\\message_ui.py": "637ec251f82d8ab068f4565c497e36a0a10a98f55fec40c5b314252d55c182b1",
+    "code\\operations.py": "c0cbb529f651f58876b8b32336807e7e308f2b566e412d265a5b91a618c1d771",
+    "code\\products.py": "bf5f9e2d2ffa1a2454bffd46438f8563fd57324214d438b4e9d62e6236581b96",
+    "code\\products_ui.py": "aa1cfaec5aefbb78b2b9171e9ff259228708de2ba959dc377eccba4123156e87",
+    "code\\registration_ui.py": "c3728e35e01f88013787e493da35c5f61dfbe2cf98a98da30d51e67f8b56e4d4",
+    "code\\schema.py": "b07006a27f3b6c20d7689238655f7fdda1b5e0b8bff80e10624049fb17625551",
+    "code\\security.py": "8a628635f181e985d28d368c937593a625dd1868f63122882a4c7a49e3ff59db",
+    "code\\seller_ui.py": "b05741eabf72428e200eb0e9ccda072b3ad7b6cb3582d118faef848cd71946d5",
+    "code\\trades.py": "55a19c7873f832e68c01a159c05e6bccf75180fa8ba7e7b1b12e82f518200072",
+    "code\\trades_ui.py": "6f11b6f65f1468891cc06f5577e94eb93e724fb3d3b803479e7b9c54d2d8d7c3",
+    "code\\ui_common.py": "6fc9a134eca95130fabe13507c955e7ea0af6dd3420eb15d120bd6cfaf162611",
+    "code\\ui_runtime.py": "5b86ffdf9d54cd562a1f6e0b0027ccf335d972e9f4951e869a3262a88af18ded",
+    "code\\tests\\test_accounts.py": "2c86ef0486d8a49420e344ac91c03f0d88efd1eaaa45f4447a26150f1240fa41",
+    "code\\tests\\test_admin_presentation.py": "24365e242571d09f73240d430383abd928ce1a1faba95138c2bcea60a37008fa",
+    "code\\tests\\test_backup_audit.py": "8ae1fd38912d9e92b9f03637a7819f398754994c823b86f9d5c16b65dd2bac41",
+    "code\\tests\\test_community.py": "d8dc4eeccc877a11e003063a5a2042d4e12667c40d1a6f0c2f25a2c661988d7c",
+    "code\\tests\\test_detail_ui.py": "b42c0be42910ce849ec33e859a720ae578a67616e4b1ee1435f5f516a655758b",
+    "code\\tests\\test_gallery.py": "685c128360308cacaff2d94370d6ce651ca9176392558c0c346d66ae95cb1c5e",
+    "code\\tests\\test_inline_editor.py": "d1f2d4960da0ffd62a7a289ac0a8cc7c85d3436717557b13997430145706a151",
+    "code\\tests\\test_money.py": "892f7b6ffa29763eec517f45d808beef33ee569f700746299bc924d96183249b",
+    "code\\tests\\test_page_state.py": "17f5f7cdeda9ca80bfa2d7ef6673c730f0e074b23b0daf2f318fa8f538348197",
+    "code\\tests\\test_presentation.py": "653f50bc3558444e748f6fe8ea14c36e6494a552a033457ed47694ce03ba60b6",
+    "code\\tests\\test_product_messages.py": "a7f299709b6057826e5bcd1f448b338634ce8b34572ebd0ba6d5c20bcdbc2bad",
+    "code\\tests\\test_reservation_ui.py": "31a0f3018329836d59bc97195c9bd585d426bb174f535f6f4d44b6bdad19f5ed",
+    "code\\tests\\test_ui_runtime.py": "6e6d011b0651f3a488a9cb4d4f69c2367a28bee73b628fa5a71c0d8566db7bb2",
+    "code\\tests\\test_workflows.py": "b0e3faed48ac4a1a053542d69b36d05dc8f6455dfb1b60f111697815efd03ecd"
+  },
+  "production_metrics": {
+    "scope": "production Python only; tests/demo/benchmark/assets/generated build excluded; SQL strings count as implementation",
+    "files": {
+      "accounts.py": {
+        "physical_lines": 112,
+        "nonblank_noncomment_nondocstring": 81
+      },
+      "admin_ui.py": {
+        "physical_lines": 830,
+        "nonblank_noncomment_nondocstring": 739
+      },
+      "catalog.py": {
+        "physical_lines": 364,
+        "nonblank_noncomment_nondocstring": 338
+      },
+      "community.py": {
+        "physical_lines": 203,
+        "nonblank_noncomment_nondocstring": 174
+      },
+      "core.py": {
+        "physical_lines": 233,
+        "nonblank_noncomment_nondocstring": 169
+      },
+      "database.py": {
+        "physical_lines": 125,
+        "nonblank_noncomment_nondocstring": 101
+      },
+      "domain.py": {
+        "physical_lines": 26,
+        "nonblank_noncomment_nondocstring": 18
+      },
+      "editor_ui.py": {
+        "physical_lines": 299,
+        "nonblank_noncomment_nondocstring": 271
+      },
+      "governance.py": {
+        "physical_lines": 312,
+        "nonblank_noncomment_nondocstring": 275
+      },
+      "images.py": {
+        "physical_lines": 72,
+        "nonblank_noncomment_nondocstring": 51
+      },
+      "main.py": {
+        "physical_lines": 484,
+        "nonblank_noncomment_nondocstring": 433
+      },
+      "manage.py": {
+        "physical_lines": 45,
+        "nonblank_noncomment_nondocstring": 37
+      },
+      "market_ui.py": {
+        "physical_lines": 573,
+        "nonblank_noncomment_nondocstring": 515
+      },
+      "message_ui.py": {
+        "physical_lines": 365,
+        "nonblank_noncomment_nondocstring": 321
+      },
+      "operations.py": {
+        "physical_lines": 457,
+        "nonblank_noncomment_nondocstring": 402
+      },
+      "products.py": {
+        "physical_lines": 33,
+        "nonblank_noncomment_nondocstring": 21
+      },
+      "products_ui.py": {
+        "physical_lines": 15,
+        "nonblank_noncomment_nondocstring": 8
+      },
+      "registration_ui.py": {
+        "physical_lines": 72,
+        "nonblank_noncomment_nondocstring": 61
+      },
+      "schema.py": {
+        "physical_lines": 185,
+        "nonblank_noncomment_nondocstring": 175
+      },
+      "security.py": {
+        "physical_lines": 51,
+        "nonblank_noncomment_nondocstring": 38
+      },
+      "seller_ui.py": {
+        "physical_lines": 799,
+        "nonblank_noncomment_nondocstring": 703
+      },
+      "trades.py": {
+        "physical_lines": 439,
+        "nonblank_noncomment_nondocstring": 393
+      },
+      "trades_ui.py": {
+        "physical_lines": 694,
+        "nonblank_noncomment_nondocstring": 622
+      },
+      "ui_common.py": {
+        "physical_lines": 760,
+        "nonblank_noncomment_nondocstring": 662
+      },
+      "ui_runtime.py": {
+        "physical_lines": 170,
+        "nonblank_noncomment_nondocstring": 130
+      }
+    },
+    "physical_total": 7718,
+    "nonblank_noncomment_nondocstring_total": 6738,
+    "checked_at": "2026-12-10"
+  },
+  "limits": [
+    "No coverage percentage measured; 18 separate test methods satisfy the case-count route.",
+    "Two failed inputs have one root cause: count as one fixed product defect.",
+    "Full regression is not claimed as the planned course five-module integration task.",
+    "No release build, CI, fuzzing or student execution claimed in this record."
+  ]
+}

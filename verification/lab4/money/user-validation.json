@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-12-10T03:16:31.8549533+00:00",
+  "evidence_kind": "user_execution_of_fixed_money_unit_tests",
+  "run_directory": "verification/lab4/money/20261210T031535-250044Z-user",
+  "screenshot_source": "C:\\Users\\12822\\AppData\\Local\\Temp\\codex-clipboard-01be74bc-abe7-4bcd-bd04-58d5330ff52b.png",
+  "screenshot_saved": "verification/lab4/money/user-validation.png",
+  "screenshot_sha256": "7e1cffe16a0926ae745002e7fe6e1aabcfb753d45ee15d0fef660b9e7a9ee9b8",
+  "observed_tests_run": 18,
+  "observed_result": "OK",
+  "exit_code": 0,
+  "source_hashes_match_current_and_assistant_run": {
+    "code\\core.py": true,
+    "code\\tests\\test_money.py": true
+  },
+  "runner_hash_matches": true,
+  "limits": [
+    "Confirms user execution of the fixed 18-case unit suite, not independent review of every source line.",
+    "The earlier 144-case regression was run by the assistant; this screenshot does not establish a user full-regression run.",
+    "Two originally failing cases refer to one defect LLM-001, not two fixes."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "phase": "after",
+  "started_at": "2026-12-10T03:07:49.644558+00:00",
+  "duration_seconds": 0.220679,
+  "argv": [
+    "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_money.py",
+    "-v"
+  ],
+  "cwd": "C:\\Users\\12822\\Documents\\secondhand-trading-requirements\\code",
+  "python_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "source_commit": "4d12ebcc43531645f1095502716280c03b27aa8c",
+  "source_sha256": {
+    "code\\core.py": "98f0b17d3abc687ae97f348e8d0f5cd596abbb281301bd97267c4578279e485f",
+    "code\\tests\\test_money.py": "892f7b6ffa29763eec517f45d808beef33ee569f700746299bc924d96183249b"
+  },
+  "runner_sha256": "88c856c79a3982ac9b438818ffdb3018b601daedc8a4bde699fb996165b9c67c",
+  "exit_code": 0,
+  "evidence": "verification\\lab4\\money\\20261210T030749-629026Z-after",
+  "note": "Tests run against the current checkout. The before phase does not restore old code. Unit tests forbid SQLite connections; regression uses existing temporary-database fixtures."
+}

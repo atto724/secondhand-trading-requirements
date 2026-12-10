@@ -1,0 +1,23 @@
+test_m01_decimal_price (test_money.MoneyTests.test_m01_decimal_price) ... ok
+test_m02_whole_yuan (test_money.MoneyTests.test_m02_whole_yuan) ... ok
+test_m03_one_cent (test_money.MoneyTests.test_m03_one_cent) ... ok
+test_m04_maximum_price (test_money.MoneyTests.test_m04_maximum_price) ... ok
+test_m05_surrounding_whitespace (test_money.MoneyTests.test_m05_surrounding_whitespace) ... ok
+test_m06_trailing_fractional_zeros (test_money.MoneyTests.test_m06_trailing_fractional_zeros) ... ok
+test_m07_zero_rejected_by_default (test_money.MoneyTests.test_m07_zero_rejected_by_default) ... ok
+test_m08_zero_allowed_explicitly (test_money.MoneyTests.test_m08_zero_allowed_explicitly) ... ok
+test_m09_negative_price_rejected (test_money.MoneyTests.test_m09_negative_price_rejected) ... ok
+test_m10_above_maximum_rejected (test_money.MoneyTests.test_m10_above_maximum_rejected) ... ok
+test_m11_fraction_of_cent_rejected (test_money.MoneyTests.test_m11_fraction_of_cent_rejected) ... ok
+test_m12_empty_input_rejected (test_money.MoneyTests.test_m12_empty_input_rejected) ... ok
+test_m13_nonnumeric_input_rejected (test_money.MoneyTests.test_m13_nonnumeric_input_rejected) ... ok
+test_m14_nan_rejected (test_money.MoneyTests.test_m14_nan_rejected) ... ok
+test_m15_infinity_rejected (test_money.MoneyTests.test_m15_infinity_rejected) ... ok
+test_m16_long_nonzero_tail_rejected (test_money.MoneyTests.test_m16_long_nonzero_tail_rejected) ... ok
+test_m17_long_nonzero_tail_after_price_rejected (test_money.MoneyTests.test_m17_long_nonzero_tail_after_price_rejected) ... ok
+test_m18_long_zero_tail_accepted (test_money.MoneyTests.test_m18_long_zero_tail_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.002s
+
+OK

@@ -1,0 +1,6 @@
+{
+  "format_exit_code": 0,
+  "pylint_exit_code": 0,
+  "pylint_command": "python -B -X utf8 -m pylint --persistent=n code top-level 27 Python files; cwd=code",
+  "format_command": "python tools/check_format.py code top-level Python files and code/tests"
+}

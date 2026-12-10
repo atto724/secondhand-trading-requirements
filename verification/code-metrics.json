@@ -18,8 +18,8 @@
       "nonblank_noncomment_nondocstring": 174
     },
     "core.py": {
-      "physical_lines": 229,
-      "nonblank_noncomment_nondocstring": 166
+      "physical_lines": 233,
+      "nonblank_noncomment_nondocstring": 169
     },
     "database.py": {
       "physical_lines": 125,
@@ -102,7 +102,7 @@
       "nonblank_noncomment_nondocstring": 130
     }
   },
-  "physical_total": 7714,
-  "nonblank_noncomment_nondocstring_total": 6735,
-  "checked_at": "2026-11-18"
+  "physical_total": 7718,
+  "nonblank_noncomment_nondocstring_total": 6738,
+  "checked_at": "2026-12-10"
 }

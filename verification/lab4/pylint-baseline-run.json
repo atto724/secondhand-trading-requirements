@@ -1,0 +1,59 @@
+{
+  "recorded_at": "2026-12-10T09:18:44+08:00",
+  "execution_source": "用户在PowerShell执行，助手核对日志文件及用户截图；未重复运行扫描。",
+  "source_commit": "96fb6313c77d99bcbc957a26b2de8ab4962175ba",
+  "branch": "codex/lab4-analysis",
+  "working_directory": "code",
+  "command": "$sourceFiles = @(Get-ChildItem -File -Filter *.py | ForEach-Object FullName); .\\.venv\\Scripts\\python.exe -m pylint --persistent=n @sourceFiles 2>&1 | Tee-Object -FilePath ..\\verification\\lab4\\pylint-baseline.txt",
+  "tool_version": "Pylint 4.1.3; astroid 4.3.4; Python 3.14.7",
+  "config_path": "code/pyproject.toml",
+  "config_snapshot": "verification/lab4/pylint-config-baseline.toml",
+  "config_sha256": "168f9148290ea0763210fc6f5d7cb4e40e09e645afd3b0c6fed8ad306070d855",
+  "disabled_checks": [
+    "broad-exception-caught",
+    "implicit-str-concat",
+    "duplicate-code"
+  ],
+  "scope": "code目录顶层27个Python文件；包含demo.py和benchmark.py，不包含tests及demo_assets子目录。",
+  "files": {
+    "code/accounts.py": "0c106646cbe4551254674b2fd5dbb59a3eeb2f34bf36294251aea171326dc154",
+    "code/admin_ui.py": "a71ec7da37854eb8baeb15ff31c67082e951c1793c65af30e50fe0e9ca56fd07",
+    "code/benchmark.py": "22366b7b3db5fe5548f0d2e4ed3af1c3b765c3a0de7cc7a1b1137c994ded3169",
+    "code/catalog.py": "1c1b2782174f6e6a1ff58cdfc7881d46f4ac1d9600a81a76db1ca76dbb663158",
+    "code/community.py": "3c100e32fea1e64d0fa36af35fbf9aa96bc3768deae10034a3b35f71d76bee0c",
+    "code/core.py": "30250c83fd616bfa4d341f776e1c7b1eff62df2601dd633aa02358078b894a76",
+    "code/database.py": "2cc00206843e67b47b84ec680137c8a97c8bdfb0b224c5330381e31c7f43a7f1",
+    "code/demo.py": "c9a9edbe16af2410450c5d70645ad26ae59ff06f9566f4cf6edf7c9c6a976743",
+    "code/domain.py": "8548b5359cf8f268b312e1f720a4746cf77c7e872f85081e959a923bbd938d2a",
+    "code/editor_ui.py": "50279f45c01db3b34485f1ead2fa602f592624603b22ba68dcf63822d48ba7e2",
+    "code/governance.py": "6025ac89b8fcd6a0156301b335102f9f0b509e285d5bb1139d04b651383f4a3b",
+    "code/images.py": "9338f74194f348a497e43b977262d9102963d929ad459d5a60d9ea27bbafe01f",
+    "code/main.py": "bfda8bda4ff783237f6fec4177a40ac9eed80f40d1ebb0a9e6fa308cb733e2e1",
+    "code/manage.py": "86ca748a79dd1074f05a71c6b5ec3a00256a27be929764c439f78462c6d5d711",
+    "code/market_ui.py": "f5c3deda9f27b923a108b4c4aa0e009dd1fa72bcb101c0589a503cc0427cd19d",
+    "code/message_ui.py": "637ec251f82d8ab068f4565c497e36a0a10a98f55fec40c5b314252d55c182b1",
+    "code/operations.py": "c0cbb529f651f58876b8b32336807e7e308f2b566e412d265a5b91a618c1d771",
+    "code/products.py": "bf5f9e2d2ffa1a2454bffd46438f8563fd57324214d438b4e9d62e6236581b96",
+    "code/products_ui.py": "aa1cfaec5aefbb78b2b9171e9ff259228708de2ba959dc377eccba4123156e87",
+    "code/registration_ui.py": "c3728e35e01f88013787e493da35c5f61dfbe2cf98a98da30d51e67f8b56e4d4",
+    "code/schema.py": "b07006a27f3b6c20d7689238655f7fdda1b5e0b8bff80e10624049fb17625551",
+    "code/security.py": "8a628635f181e985d28d368c937593a625dd1868f63122882a4c7a49e3ff59db",
+    "code/seller_ui.py": "b05741eabf72428e200eb0e9ccda072b3ad7b6cb3582d118faef848cd71946d5",
+    "code/trades.py": "55a19c7873f832e68c01a159c05e6bccf75180fa8ba7e7b1b12e82f518200072",
+    "code/trades_ui.py": "6f11b6f65f1468891cc06f5577e94eb93e724fb3d3b803479e7b9c54d2d8d7c3",
+    "code/ui_common.py": "6fc9a134eca95130fabe13507c955e7ea0af6dd3420eb15d120bd6cfaf162611",
+    "code/ui_runtime.py": "5b86ffdf9d54cd562a1f6e0b0027ccf335d972e9f4951e869a3262a88af18ded"
+  },
+  "observed_result": {
+    "score": "10.00/10",
+    "diagnostic_count": 0,
+    "exit_code": "未在用户命令中单独记录，不能从截图补造。",
+    "false_positive_rate": "不适用：没有可判定的缺陷报告，分母为零。"
+  },
+  "limitations": [
+    "使用既有自定义阈值和禁用规则，不代表Pylint默认配置全检查。",
+    "没有诊断不等于业务正确，也不代表通过覆盖率、动态测试或形式化验证。",
+    "本轮未改动源码或运行测试。"
+  ],
+  "next_step": "保留此次原版扫描证据，随后开展可复查的大模型代码分析；形式化工具或替代静态工具的选择仍需可行性核对。"
+}

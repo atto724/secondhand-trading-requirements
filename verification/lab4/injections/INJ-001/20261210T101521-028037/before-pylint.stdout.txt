@@ -1,0 +1,54 @@
+[
+    {
+        "type": "error",
+        "module": "demo",
+        "obj": "",
+        "line": 9,
+        "column": 0,
+        "endLine": 9,
+        "endColumn": 18,
+        "path": "demo.py",
+        "symbol": "import-error",
+        "message": "Unable to import 'demo_assets'",
+        "message-id": "E0401"
+    },
+    {
+        "type": "convention",
+        "module": "demo",
+        "obj": "",
+        "line": 9,
+        "column": 0,
+        "endLine": 9,
+        "endColumn": 18,
+        "path": "demo.py",
+        "symbol": "wrong-import-order",
+        "message": "third party import \"demo_assets\" should be placed before first party import \"database\" ",
+        "message-id": "C0411"
+    },
+    {
+        "type": "error",
+        "module": "ui_common",
+        "obj": "",
+        "line": 15,
+        "column": 0,
+        "endLine": 15,
+        "endColumn": 18,
+        "path": "ui_common.py",
+        "symbol": "import-error",
+        "message": "Unable to import 'demo_assets'",
+        "message-id": "E0401"
+    },
+    {
+        "type": "convention",
+        "module": "ui_common",
+        "obj": "",
+        "line": 15,
+        "column": 0,
+        "endLine": 15,
+        "endColumn": 18,
+        "path": "ui_common.py",
+        "symbol": "wrong-import-order",
+        "message": "third party import \"demo_assets\" should be placed before first party imports \"ui_runtime.cached_photo\", \"database\" ",
+        "message-id": "C0411"
+    }
+]

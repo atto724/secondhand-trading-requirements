@@ -1,0 +1,7 @@
+{
+  "scope": "仅评估主动植入目标INJ-001，不重新评估原有12条Bandit告警。",
+  "target_detected": false,
+  "target_missed": true,
+  "miss_note": "Bandit无对应报告，记本目标漏报，不放入false_positive。",
+  "method": "已知植入内容的定向评估，不能表述为独立盲测。"
+}

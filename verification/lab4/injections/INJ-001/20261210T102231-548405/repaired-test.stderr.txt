@@ -1,0 +1,6 @@
+test_normal_prices (__main__.MoneySmokeTest.test_normal_prices) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

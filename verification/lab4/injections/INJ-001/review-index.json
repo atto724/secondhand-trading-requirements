@@ -1,0 +1,17 @@
+{
+  "accepted_run": "verification/lab4/injections/INJ-001/20261210T101712-237129",
+  "earlier_attempt": {
+    "path": "verification/lab4/injections/INJ-001/20261210T101521-028037",
+    "classification": "实验环境不完整，排除出正式工具检出比较",
+    "reason": "首次临时副本漏带demo_assets/__init__.py，Pylint产生E0401及C0411；不是产品缺陷或工具误报。首次all_checks_passed未检查基线诊断，不能作为正式结论。原始输出保留，新增基线零诊断及仅一条目标诊断校验后重跑。"
+  },
+  "user_reproduction": {
+    "status": "用户已实际运行并提供截图，结果一致；独立源码判断未据此认定完成。",
+    "record": "verification/lab4/injections/INJ-001/user-validation.json"
+  },
+  "remaining_injections": [
+    "INJ-002",
+    "INJ-003"
+  ],
+  "llm_original_finding": "LLM-001尚未修复。"
+}

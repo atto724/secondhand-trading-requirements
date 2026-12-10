@@ -1,0 +1,16 @@
+{
+  "INJ-001": {
+    "name": "未定义变量导致正常金额转换失败",
+    "File": "code/core.py",
+    "Line": 177,
+    "At": "cents = undefined_amount * 100",
+    "origin": "用户已确认的主动植入，临时源码副本",
+    "classification": "true_positive",
+    "expected": "19.90返回1990分",
+    "actual": "NameError；另2组正常输入同样失败，属于同一缺陷。",
+    "reason": "函数内只有amount定义，模块未定义undefined_amount；对合法输入执行到177行时名称解析失败。",
+    "tool_evidence": "injected-pylint.stdout.txt中的E0602",
+    "repaired": "恢复原amount语句后，同一测试通过；未修复原有LLM-001。",
+    "user_review": "待用户复现并独立判断。"
+  }
+}

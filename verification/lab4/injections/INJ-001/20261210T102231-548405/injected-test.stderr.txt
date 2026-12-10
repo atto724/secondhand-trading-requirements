@@ -1,0 +1,45 @@
+test_normal_prices (__main__.MoneySmokeTest.test_normal_prices) ... 
+  test_normal_prices (__main__.MoneySmokeTest.test_normal_prices) (price='19.90') ... ERROR
+  test_normal_prices (__main__.MoneySmokeTest.test_normal_prices) (price='0.01') ... ERROR
+  test_normal_prices (__main__.MoneySmokeTest.test_normal_prices) (price='99999999.99') ... ERROR
+
+======================================================================
+ERROR: test_normal_prices (__main__.MoneySmokeTest.test_normal_prices) (price='19.90')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\12822\AppData\Local\Temp\lab4-inj001-e_kcf6bt\probe.py", line 15, in test_normal_prices
+    self.assertEqual(money(text), expected)
+                     ~~~~~^^^^^^
+  File "C:\Users\12822\AppData\Local\Temp\lab4-inj001-e_kcf6bt\core.py", line 177, in money
+    cents = undefined_amount * 100
+            ^^^^^^^^^^^^^^^^
+NameError: name 'undefined_amount' is not defined
+
+======================================================================
+ERROR: test_normal_prices (__main__.MoneySmokeTest.test_normal_prices) (price='0.01')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\12822\AppData\Local\Temp\lab4-inj001-e_kcf6bt\probe.py", line 15, in test_normal_prices
+    self.assertEqual(money(text), expected)
+                     ~~~~~^^^^^^
+  File "C:\Users\12822\AppData\Local\Temp\lab4-inj001-e_kcf6bt\core.py", line 177, in money
+    cents = undefined_amount * 100
+            ^^^^^^^^^^^^^^^^
+NameError: name 'undefined_amount' is not defined
+
+======================================================================
+ERROR: test_normal_prices (__main__.MoneySmokeTest.test_normal_prices) (price='99999999.99')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\12822\AppData\Local\Temp\lab4-inj001-e_kcf6bt\probe.py", line 15, in test_normal_prices
+    self.assertEqual(money(text), expected)
+                     ~~~~~^^^^^^
+  File "C:\Users\12822\AppData\Local\Temp\lab4-inj001-e_kcf6bt\core.py", line 177, in money
+    cents = undefined_amount * 100
+            ^^^^^^^^^^^^^^^^
+NameError: name 'undefined_amount' is not defined
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=3)

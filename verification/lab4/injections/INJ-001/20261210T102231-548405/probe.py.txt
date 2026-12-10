@@ -1,0 +1,17 @@
+import sys
+import unittest
+
+def forbid_database(event, args):
+    if event == "sqlite3.connect":
+        raise RuntimeError("Database access forbidden in INJ-001")
+
+sys.addaudithook(forbid_database)
+from core import money
+
+class MoneySmokeTest(unittest.TestCase):
+    def test_normal_prices(self):
+        for text, expected in [("19.90", 1990), ("0.01", 1), ("99999999.99", 9999999999)]:
+            with self.subTest(price=text):
+                self.assertEqual(money(text), expected)
+
+unittest.main(verbosity=2)

@@ -1,0 +1,28 @@
+{
+  "recorded_at": "2026-12-10T10:23:50+08:00",
+  "execution_source": "用户亲自在PowerShell执行run_inj001.py并提供终端截图，助手核对对应目录原始输出。",
+  "run_directory": "verification/lab4/injections/INJ-001/20261210T102231-548405",
+  "screenshot": "verification/lab4/injections/INJ-001/user-validation.png",
+  "screenshot_sha256": "10e16f77e1f3330a8bb6ac7419ffc70c617c2764086d9aa3d785e085390e130e",
+  "observed_test_exit_codes": {
+    "before": 0,
+    "injected": 1,
+    "repaired": 0
+  },
+  "observed_checks": {
+    "before_passed": true,
+    "injected_failed_with_expected_name_error": true,
+    "repaired_passed": true,
+    "pylint_detected_E0602": true,
+    "pylint_baseline_clean": true,
+    "pylint_only_injected_diagnostic": true,
+    "scanner_files_ok": true,
+    "production_sources_unchanged": true
+  },
+  "bandit_target_report_count": 0,
+  "comparison": "与助手正式运行一致；源码哈希和脚本哈希一致。",
+  "script_final_exit_code": "用户截图没有显示LASTEXITCODE，不补造；三阶段子进程退出码已记录。",
+  "scope": "INJ-001隔离植入的用户实际复现；不是课程十条单元测试、全量回归或LLM-001修复。",
+  "user_review": "用户已完成运行并提供结果；不据截图声称已完成全部源码独立审查或报告书写。",
+  "provenance_note": "summary.json中的Assistant run通用限制文字来自脚本静态模板；本目录的实际用户执行来源由截图及本记录确认，原始输出不改写。"
+}

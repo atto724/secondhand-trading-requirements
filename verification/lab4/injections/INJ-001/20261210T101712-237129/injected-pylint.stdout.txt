@@ -1,0 +1,15 @@
+[
+    {
+        "type": "error",
+        "module": "core",
+        "obj": "money",
+        "line": 177,
+        "column": 16,
+        "endLine": 177,
+        "endColumn": 32,
+        "path": "core.py",
+        "symbol": "undefined-variable",
+        "message": "Undefined variable 'undefined_amount'",
+        "message-id": "E0602"
+    }
+]
